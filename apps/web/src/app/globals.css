@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/*
+ * Дизайн-токены «Лекторий».
+ * Калибровка взята из мастер-промта (§3) и сверена с референсом.
+ */
+@theme {
+  --color-background: #f8f8f6;
+  --color-surface: #ffffff;
+  --color-surface-muted: #fbfbfa;
+  --color-ink: #18191d;
+  --color-ink-secondary: #71717a;
+  --color-ink-tertiary: #6b6b75;
+  --color-line: #e7e7e4;
+  --color-line-strong: #d8d8d4;
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-primary-soft: #eef0ff;
+  --color-success: #22c55e;
+  --color-success-ink: #15803d;
+  --color-success-soft: #ecfdf3;
+  --color-warning: #f59e0b;
+  --color-warning-ink: #b45309;
+  --color-warning-soft: #fffaeb;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fef3f2;
+
+  --radius-card: 12px;
+
+  --font-sans:
+    "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial,
+    sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  min-width: 0;
+}
+
+html { scroll-padding-top: 72px; }
+
+/* Установленный Inter либо системный шрифт: сборке не требуется скачивание. */
+input, textarea, select { min-width: 0; }
+[id] { scroll-margin-top: 72px; }
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Видимый фокус обязателен: WCAG 2.2 AA, §12 мастер-промта. */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Тонкие скроллбары, чтобы рабочие области не «прыгали» по ширине. */
+.thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+}

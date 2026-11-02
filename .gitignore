@@ -1,0 +1,19 @@
+node_modules/
+.next/
+dist/
+.turbo/
+*.tsbuildinfo
+.env
+.env.local
+screenshots/
+
+# Локальное хранилище вместо БД — это runtime-данные, а не исходники.
+data/
+
+# Данные E2E-прогонов.
+.e2e-data/
+test-results/
+playwright-report/
+.release-backups/
+.release-data/
+.reference-data-20261004/

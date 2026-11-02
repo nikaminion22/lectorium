@@ -1,0 +1,1045 @@
+{
+  "title": "Референсы сайта Лекторий",
+  "updatedOn": "2026-10-04",
+  "screenshotCount": 51,
+  "originalCount": 1,
+  "note": "capturedOn=null: точная дата снимка не подтверждается этим манифестом. width/height - размеры файла, viewport - настройки захвата. SHA-256 рассчитан по содержимому файлов.",
+  "images": [
+    {
+      "file": "source/topic-note-1440-original.jpg",
+      "title": "Исходный макет рабочего пространства",
+      "tags": [
+        "original"
+      ],
+      "width": 1280,
+      "height": 910,
+      "bytes": 115842,
+      "sha256": "13634ec54b353debb695d46b89742083df473e28eab78a8dd65bdfca1bdfa8ba",
+      "kind": "original-reference",
+      "capturedOn": null,
+      "note": "Старый визуальный референс; не утверждённый экран мобильного приложения."
+    },
+    {
+      "file": "screenshots/01-home-desktop.jpg",
+      "title": "Главная, недавние темы, очередь обработки, избранное",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 80129,
+      "sha256": "7e5402d3a16ca2a6e77a14c80ef5bb7a6f9376dcfbd781bf456689f652d45cf3",
+      "kind": "site-screenshot",
+      "number": 1,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/02-library-desktop.jpg",
+      "title": "Общая библиотека по предметам и папкам",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1424,
+      "height": 1835,
+      "bytes": 166124,
+      "sha256": "e4f8dd42145c21fbbe29f7ead983bb944600fd142ce12d96198c4ad5286dc97f",
+      "kind": "site-screenshot",
+      "number": 2,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/03-topics-desktop.jpg",
+      "title": "Список тем",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 56078,
+      "sha256": "2325a4e511d3798efaf914d4de27d74d046ba51b6270e7454d489140f8159c14",
+      "kind": "site-screenshot",
+      "number": 3,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/04-notes-desktop.jpg",
+      "title": "Список конспектов и помощник",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 60472,
+      "sha256": "b0b2e2c9710f2d3bf7477e1895db03de82352f3d1e849f175e6dede230b73b49",
+      "kind": "site-screenshot",
+      "number": 4,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/05-tests-desktop.jpg",
+      "title": "Список тестов и слабые темы",
+      "tags": [
+        "desktop",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 48972,
+      "sha256": "8ae1daa374706d9d4ea4ec0a18950abebe09ae5234c0e4a199420a0dd177af3f",
+      "kind": "site-screenshot",
+      "number": 5,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/06-favorites-desktop.jpg",
+      "title": "Текущее избранное",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 45365,
+      "sha256": "78830c5f0cb2ebeb6abf47c17c4a265a0729596ae915471ded9c500de530965c",
+      "kind": "site-screenshot",
+      "number": 6,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/07-settings-desktop.jpg",
+      "title": "Профиль, программы, обучение и хранилище",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1424,
+      "height": 1475,
+      "bytes": 85472,
+      "sha256": "eb135a41030c6bf47b47e60acb4a79cf3aa93ecbbaabc86ac8b523d9899887aa",
+      "kind": "site-screenshot",
+      "number": 7,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/08-programme-dialog.jpg",
+      "title": "Новая программа обучения",
+      "tags": [
+        "desktop",
+        "dialog"
+      ],
+      "width": 1424,
+      "height": 1475,
+      "bytes": 91998,
+      "sha256": "2d5e3ec63c3e981608b7bcc2a7e276de7bbe5cfbb799c1e6f85024787546b923",
+      "kind": "site-screenshot",
+      "number": 8,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/09-folder-dialog.jpg",
+      "title": "Новая папка и настройка приватности",
+      "tags": [
+        "desktop",
+        "dialog"
+      ],
+      "width": 1424,
+      "height": 1986,
+      "bytes": 166542,
+      "sha256": "5f948d03f0f23857e457db3f51a38689f182f4fadbc64f414d744ef5461b6305",
+      "kind": "site-screenshot",
+      "number": 9,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/10-subject-dialog.jpg",
+      "title": "Новый учебный предмет",
+      "tags": [
+        "desktop",
+        "dialog"
+      ],
+      "width": 1424,
+      "height": 1986,
+      "bytes": 169577,
+      "sha256": "5c14191c2efd7cd7b42d83256d30e7b093f0f61584abe4b0c404ccafa01398e9",
+      "kind": "site-screenshot",
+      "number": 10,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/11-library-mine-table.jpg",
+      "title": "Личные материалы в таблице",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 81695,
+      "sha256": "1dbe4a590372141116781fd87084626bc51fac3f1a0f018e01ce680fe3259109",
+      "kind": "site-screenshot",
+      "number": 11,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/12-library-mine-cards.jpg",
+      "title": "Личные материалы в карточках",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 70072,
+      "sha256": "02ef27883666535f068bf4cb2b80717eda28463e57edee50800ed004ee3d21ea",
+      "kind": "site-screenshot",
+      "number": 12,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/13-upload-files.jpg",
+      "title": "Добавление файлов",
+      "tags": [
+        "desktop",
+        "dialog"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 84782,
+      "sha256": "f041d60a81d8361fcf735aa6be1d47c5d2acb89d30095ee3ba014b25f1693ad0",
+      "kind": "site-screenshot",
+      "number": 13,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/14-upload-link.jpg",
+      "title": "Добавление ссылки",
+      "tags": [
+        "desktop",
+        "dialog"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 77788,
+      "sha256": "5342d51bebc861e3728ff78651bfd8e61461d330c1344c9a1c9ba2a803149e8b",
+      "kind": "site-screenshot",
+      "number": 14,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/15-upload-text.jpg",
+      "title": "Добавление текста",
+      "tags": [
+        "desktop",
+        "dialog"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 77324,
+      "sha256": "497c83025fb0bc63f6928d5c8f86c6f3a874423a44262960dad2fc4d697b2b48",
+      "kind": "site-screenshot",
+      "number": 15,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/16-topic-note.jpg",
+      "title": "Конспект, оглавление, цитаты и помощник",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1424,
+      "height": 1337,
+      "bytes": 179095,
+      "sha256": "f6bec104897dcb060539bebba2f7962b41b116dc3b74f9d7d7b17b36aead7a44",
+      "kind": "site-screenshot",
+      "number": 16,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/17-note-edit.jpg",
+      "title": "Редактирование раздела конспекта",
+      "tags": [
+        "desktop",
+        "dialog"
+      ],
+      "width": 1424,
+      "height": 1382,
+      "bytes": 179307,
+      "sha256": "93ad780c03fc3826eced5da18cb70e7b122bcb1dbd879a00b2543fc531b7db81",
+      "kind": "site-screenshot",
+      "number": 17,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/18-topic-overview.jpg",
+      "title": "Обзор темы",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 104472,
+      "sha256": "e75dc1ef2cc157ddd79819de33db8f6c455add98b66256249bd134b846442d15",
+      "kind": "site-screenshot",
+      "number": 18,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/19-topic-sources.jpg",
+      "title": "Источники темы",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 99766,
+      "sha256": "51734c99cbd68a320767686aba530db72eb21d9eb54bbab926d7a3924fad1d8e",
+      "kind": "site-screenshot",
+      "number": 19,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/20-topic-transcript.jpg",
+      "title": "Транскрипция и поиск по ней",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 160210,
+      "sha256": "d2e7ac623dc90a196338fdef76f2f3edbf8dca26a85660155b32740f5a4e6a98",
+      "kind": "site-screenshot",
+      "number": 20,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/21-transcribe-dialog.jpg",
+      "title": "Выбор локальной модели транскрибации",
+      "tags": [
+        "desktop",
+        "dialog"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 152892,
+      "sha256": "8cda6e8f3b16aebbb5d36207be0aa0c792f971e163c613d0a76c707900b40352",
+      "kind": "site-screenshot",
+      "number": 21,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/22-topic-test.jpg",
+      "title": "Вкладка теста до создания варианта",
+      "tags": [
+        "desktop",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 106041,
+      "sha256": "783e72805875c449fc23d8d49a0092f56f759992847c96b098452ac3953ef6b2",
+      "kind": "site-screenshot",
+      "number": 22,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/23-quiz-settings.jpg",
+      "title": "Настройки варианта теста",
+      "tags": [
+        "desktop",
+        "dialog",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 110869,
+      "sha256": "26dbffa1476f207a9db810e30d569c5ce1a9b197561dd60b898b9d9aeabb639d",
+      "kind": "site-screenshot",
+      "number": 23,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/24-favorites-archived.jpg",
+      "title": "Ранее отмеченные материалы",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 53738,
+      "sha256": "25d4c402985333454de19e4563868fa776fd3132bb7e63b6ea65e2fed179deb8",
+      "kind": "site-screenshot",
+      "number": 24,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/25-site-assistant-answer.jpg",
+      "title": "Ответ помощника со ссылками на материалы",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 77822,
+      "sha256": "f1249a7b72d00b5fb88a52899b689e69a319815daf77c2c32e20c10744eb51ab",
+      "kind": "site-screenshot",
+      "number": 25,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/26-note-pending.jpg",
+      "title": "Текущий демо-конспект темы «Клеточное дыхание»; не использовать как образец корректного loading-состояния",
+      "tags": [
+        "desktop"
+      ],
+      "width": 1424,
+      "height": 1337,
+      "bytes": 179732,
+      "sha256": "6baa6060eeb5205b7645c5cf2976b3f85bd84c28f8c411d3a738f6db442d8d35",
+      "kind": "site-screenshot",
+      "number": 26,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/27-mobile-home.jpg",
+      "title": "Главная",
+      "tags": [
+        "mobile"
+      ],
+      "width": 374,
+      "height": 1160,
+      "bytes": 40586,
+      "sha256": "d704a0a3feadfe40ef0383fbe7e3667eaf5101f255d40ba5fe2dbbda248116d4",
+      "kind": "site-screenshot",
+      "number": 27,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/28-mobile-navigation.jpg",
+      "title": "Мобильная навигация",
+      "tags": [
+        "mobile"
+      ],
+      "width": 374,
+      "height": 1160,
+      "bytes": 25481,
+      "sha256": "804f78578c43cb73683e8a76b46fcef58df299fddd76f4cdfcdbb8aeb73e0c1b",
+      "kind": "site-screenshot",
+      "number": 28,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/29-mobile-library.jpg",
+      "title": "Общая библиотека",
+      "tags": [
+        "mobile"
+      ],
+      "width": 374,
+      "height": 3198,
+      "bytes": 134222,
+      "sha256": "4ce539734ab359d909658d840a08db0d99f0a466dda19d3fc9a33df16ff289c0",
+      "kind": "site-screenshot",
+      "number": 29,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/30-mobile-note.jpg",
+      "title": "Конспект",
+      "tags": [
+        "mobile"
+      ],
+      "width": 387,
+      "height": 1892,
+      "bytes": 118452,
+      "sha256": "ea9aa00bb7e60b10b0fe22d092c6d009f11b3f7f3eb6009923462f28f541fc6c",
+      "kind": "site-screenshot",
+      "number": 30,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/31-mobile-assistant.jpg",
+      "title": "Помощник темы",
+      "tags": [
+        "mobile"
+      ],
+      "width": 387,
+      "height": 1892,
+      "bytes": 109784,
+      "sha256": "012c7346a67b06bded9182fad7d3b0d6cb642dcf3802ef7c80ca22b6743e8dd0",
+      "kind": "site-screenshot",
+      "number": 31,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/32-mobile-upload.jpg",
+      "title": "Добавление материала",
+      "tags": [
+        "mobile",
+        "dialog"
+      ],
+      "width": 387,
+      "height": 1892,
+      "bytes": 90444,
+      "sha256": "a941a960898b745d77beafbf4b743f478218265a84da10b7a78074659fb603af",
+      "kind": "site-screenshot",
+      "number": 32,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/33-mobile-test.jpg",
+      "title": "Вкладка теста",
+      "tags": [
+        "mobile",
+        "quiz"
+      ],
+      "width": 387,
+      "height": 924,
+      "bytes": 42653,
+      "sha256": "2f0bd3a9afeb256e6bb01eda8132139178c1942a920300e23b53c1cdb2b8e3e1",
+      "kind": "site-screenshot",
+      "number": 33,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/34-mobile-quiz-settings.jpg",
+      "title": "Настройки теста",
+      "tags": [
+        "mobile",
+        "dialog",
+        "quiz"
+      ],
+      "width": 387,
+      "height": 924,
+      "bytes": 32770,
+      "sha256": "7d9d03a8bed047ca239835d44a2ccfa6326b1e63761728303c05bf684fa0c0be",
+      "kind": "site-screenshot",
+      "number": 34,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/35-mobile-topics.jpg",
+      "title": "Темы",
+      "tags": [
+        "mobile"
+      ],
+      "width": 374,
+      "height": 900,
+      "bytes": 24179,
+      "sha256": "08583456f20a1a0d022c21545342c35d3a5f2b80fa45a464e73189c3561e3729",
+      "kind": "site-screenshot",
+      "number": 35,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/36-mobile-notes.jpg",
+      "title": "Конспекты",
+      "tags": [
+        "mobile"
+      ],
+      "width": 374,
+      "height": 900,
+      "bytes": 28319,
+      "sha256": "bb36292d9a8c48b9f250fe5ecd3482c229998123d5c76cdede611fa6764fe593",
+      "kind": "site-screenshot",
+      "number": 36,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/37-mobile-tests.jpg",
+      "title": "Тесты",
+      "tags": [
+        "mobile",
+        "quiz"
+      ],
+      "width": 374,
+      "height": 1011,
+      "bytes": 33497,
+      "sha256": "f05b7726571e6fb155f3a5c760f6ddcff38db601594fd5f7fc0b0f5a3a591501",
+      "kind": "site-screenshot",
+      "number": 37,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/38-mobile-favorites.jpg",
+      "title": "Избранное",
+      "tags": [
+        "mobile"
+      ],
+      "width": 390,
+      "height": 844,
+      "bytes": 27978,
+      "sha256": "2ae4a2a6218610add77a45db1a8a869900e461b1173e26bcc26754f2b6a6c6e8",
+      "kind": "site-screenshot",
+      "number": 38,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/39-mobile-settings.jpg",
+      "title": "Настройки",
+      "tags": [
+        "mobile"
+      ],
+      "width": 374,
+      "height": 1592,
+      "bytes": 58139,
+      "sha256": "09211563a404063f612f649f4921b359d9d3c8a8fde421ca55cc1185ab5d92e8",
+      "kind": "site-screenshot",
+      "number": 39,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/40-mobile-transcript.jpg",
+      "title": "Транскрипция",
+      "tags": [
+        "mobile"
+      ],
+      "width": 387,
+      "height": 1576,
+      "bytes": 99112,
+      "sha256": "fef514c743e07de8f07c667923d1bc89f3feb5d4b0ce4263d6c4f5e9c703497e",
+      "kind": "site-screenshot",
+      "number": 40,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/41-mobile-sources.jpg",
+      "title": "Источники",
+      "tags": [
+        "mobile"
+      ],
+      "width": 387,
+      "height": 900,
+      "bytes": 39404,
+      "sha256": "ed190c306d99fc685ee85f96dd425acce8ffa599421ce674064d2a4447cc57f6",
+      "kind": "site-screenshot",
+      "number": 41,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/42-tablet-note.jpg",
+      "title": "Конспект на планшетной ширине 1024 × 768",
+      "tags": [
+        "tablet"
+      ],
+      "width": 1008,
+      "height": 1369,
+      "bytes": 128887,
+      "sha256": "1b05be4ae77cab320b22ad1e03427fc5f4bec0d193834b2f0e3e25e03c539710",
+      "kind": "site-screenshot",
+      "number": 42,
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "capturedOn": null,
+      "captureBatch": "previous-reference-pack"
+    },
+    {
+      "file": "screenshots/43-quiz-question-desktop.jpg",
+      "title": "Первый вопрос с одним вариантом ответа, 1440 × 1024",
+      "tags": [
+        "desktop",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 65420,
+      "sha256": "1360860b8a38195e2d0ce01aaf1496278d901fad2c2780e189b6852dbf47ba66",
+      "kind": "site-screenshot",
+      "number": 43,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    },
+    {
+      "file": "screenshots/44-quiz-question-mobile.jpg",
+      "title": "Тот же вопрос, мобильный viewport 390 × 844",
+      "tags": [
+        "mobile",
+        "quiz"
+      ],
+      "width": 387,
+      "height": 952,
+      "bytes": 38271,
+      "sha256": "5a9cdd01819791a297f94c14c5d896e1af87769ab66bf1d86419c9d8cbd12123",
+      "kind": "site-screenshot",
+      "number": 44,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    },
+    {
+      "file": "screenshots/45-quiz-multiple-desktop.jpg",
+      "title": "Вопрос с несколькими правильными вариантами",
+      "tags": [
+        "desktop",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 69068,
+      "sha256": "24cdacd0587df27a461f5ce002f246a493b398c63be9896e19a91d931f0a65ab",
+      "kind": "site-screenshot",
+      "number": 45,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    },
+    {
+      "file": "screenshots/46-quiz-resumed-desktop.jpg",
+      "title": "Восстановленная после перезагрузки попытка, вопрос 7 из 10",
+      "tags": [
+        "desktop",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 70758,
+      "sha256": "b87a3c3c82c02e3b069a3847d7b10d0af60a1802d9f6e9f27b7d8ceb6985c931",
+      "kind": "site-screenshot",
+      "number": 46,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    },
+    {
+      "file": "screenshots/47-quiz-result-desktop.jpg",
+      "title": "Результат 8 из 10, 80%, время 02:10",
+      "tags": [
+        "desktop",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 112375,
+      "sha256": "d6308955f0bcdc282d3340a7a52e18b2555629175330d20e72ea4afa9fc4776e",
+      "kind": "site-screenshot",
+      "number": 47,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    },
+    {
+      "file": "screenshots/48-quiz-review-desktop.jpg",
+      "title": "Раскрытый разбор ошибочного ответа",
+      "tags": [
+        "desktop",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 125529,
+      "sha256": "5e710a12c50869dda407406d0d7f368108dd32a92d4855957d8151d56c9fd1d3",
+      "kind": "site-screenshot",
+      "number": 48,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    },
+    {
+      "file": "screenshots/49-quiz-review-mobile.jpg",
+      "title": "Разбор ошибки на мобильной ширине",
+      "tags": [
+        "mobile",
+        "quiz"
+      ],
+      "width": 387,
+      "height": 1338,
+      "bytes": 64635,
+      "sha256": "1c809febad72ba3b6c81fb3005390d403960a61d2979d60e9ba4e45503117562",
+      "kind": "site-screenshot",
+      "number": 49,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    },
+    {
+      "file": "screenshots/50-quiz-result-mobile.jpg",
+      "title": "Результат на мобильной ширине",
+      "tags": [
+        "mobile",
+        "quiz"
+      ],
+      "width": 387,
+      "height": 1151,
+      "bytes": 47399,
+      "sha256": "2aa05c1489f80b16dea5b3937b80eba9d4dbed2b58cb06a5dc9d6512730e3af1",
+      "kind": "site-screenshot",
+      "number": 50,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    },
+    {
+      "file": "screenshots/51-quiz-history-desktop.jpg",
+      "title": "История с результатом 80% после повторной загрузки",
+      "tags": [
+        "desktop",
+        "quiz"
+      ],
+      "width": 1440,
+      "height": 1024,
+      "bytes": 111611,
+      "sha256": "f624e30b03cfa0f134e69ee82ff337256fd7f57fc90e960164eb797976d7553c",
+      "kind": "site-screenshot",
+      "number": 51,
+      "viewport": {
+        "width": 1440,
+        "height": 1024
+      },
+      "capturedOn": "2026-10-04",
+      "captureBatch": "isolated-quiz",
+      "capturedUrl": "http://localhost:3000/topics/topic-photosynthesis?tab=note",
+      "visibleTab": "test",
+      "note": "Вкладка test выбрана в UI, но URL не обновлён сайтом. Запасной шрифт вместо Inter. Изолированные демоданные."
+    }
+  ]
+}

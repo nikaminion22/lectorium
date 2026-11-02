@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Лекторий - галерея референсов сайта</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#222329;background:#f6f6f3;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}a{color:inherit;text-underline-offset:3px}button,input{font:inherit}
+.wrap{max-width:1480px;margin:auto;padding:36px 32px 64px}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#625e76;font-weight:700}
+h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;margin:10px 0 12px;line-height:1.1}header p{max-width:850px;color:#575964;line-height:1.6}
+.links{display:flex;gap:12px 24px;flex-wrap:wrap;margin:22px 0}.links a{font-size:14px;padding:10px 0;color:#4338ca;min-height:44px}
+.notice{background:#fff9e9;border:1px solid #e7dab7;border-radius:12px;padding:16px 20px;font-size:14px;line-height:1.6;margin:24px 0;color:#665126}
+.controls{display:flex;gap:16px;align-items:end;flex-wrap:wrap;margin:26px 0 16px}label{display:grid;gap:7px;font-size:13px;color:#565965;flex:1;min-width:220px;max-width:420px}
+input{width:100%;border:1px solid #d7d7db;border-radius:9px;background:white;padding:12px 14px;min-height:44px;color:#222329}
+.filters{display:flex;gap:7px;flex-wrap:wrap}.filters button{border:1px solid #dcdce1;border-radius:24px;background:white;padding:10px 15px;min-height:44px;cursor:pointer;font-size:13px}
+.filters button[aria-pressed=true]{background:#4f46e5;color:white;border-color:#4f46e5}:focus-visible{outline:3px solid #8f87ff;outline-offset:3px}
+#count{color:#676975;font-size:13px;margin:18px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{border:1px solid #dedee3;border-radius:14px;overflow:hidden;background:white;min-width:0}.card[hidden]{display:none}
+.preview{display:flex;align-items:center;justify-content:center;height:280px;padding:12px;background:#efefed;border-bottom:1px solid #e5e5e7;overflow:hidden}
+.preview img{display:block;width:100%;height:100%;object-fit:contain}.card-body{padding:18px}.tags{display:flex;gap:6px;flex-wrap:wrap}.tags span{font-size:11px;color:#63616f;background:#f0eff7;padding:4px 7px;border-radius:5px}
+h2{font-size:16px;font-weight:600;line-height:1.45;margin:12px 0 8px}h2 a{text-decoration:none}h2 a:hover{text-decoration:underline}.card p{font-size:12px;color:#767680;margin:8px 0}
+code{font-size:11px;overflow-wrap:anywhere;color:#777985}.empty{padding:32px;border:1px dashed #aaa;border-radius:12px}footer{font-size:13px;color:#656570;margin-top:36px;line-height:1.7}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.wrap{padding:24px 18px 40px}.grid{grid-template-columns:1fr}.preview{height:300px}label{max-width:none}.notice{padding:14px}.links{gap:4px 18px}}
+@media(prefers-reduced-motion:no-preference){.card{transition:border-color .15s}.card:hover{border-color:#a5a0df}}
+</style>
+</head>
+<body><main class="wrap">
+<header><div class="eyebrow">Сайт → приложение · материалы для передачи</div>
+<h1>Референсы Лектория</h1>
+<p>51 снимок интерфейса и исходный макет. Основные страницы, диалоги, мобильные состояния, вопросы теста, результат и история. Нажмите на карточку, чтобы открыть полный размер.</p>
+<nav class="links" aria-label="Документы комплекта"><a href="README.md">Содержание</a><a href="VERIFIED_HANDOFF.md">Функции и API</a><a href="REVIEW_BACKLOG.md">Список правок</a><a href="APP_BINDING_NOTES.md">Заметки для приложения</a><a href="manifest.json">Размеры и контрольные суммы</a></nav>
+</header>
+<aside class="notice"><strong>Это снимки демоверсии, не утверждённый дизайн приложения.</strong> Новые экраны теста сняты 4 октября 2026 на отдельных данных. В них используется запасной шрифт вместо Inter; видимые ограничения интерфейса оставлены без ретуши. Старые документы в source сохраняют исходные требования, а не гарантируют готовность функций.</aside>
+<div class="controls"><label>Найти экран<input id="search" type="search" placeholder="Например: конспект, результат, 49" autocomplete="off"></label>
+<div class="filters" role="group" aria-label="Группы референсов">
+<button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="desktop" aria-pressed="false">Desktop</button><button type="button" data-filter="mobile" aria-pressed="false">Мобильные</button><button type="button" data-filter="tablet" aria-pressed="false">Планшет</button><button type="button" data-filter="dialog" aria-pressed="false">Диалоги</button><button type="button" data-filter="quiz" aria-pressed="false">Тестирование</button><button type="button" data-filter="original" aria-pressed="false">Исходный макет</button>
+</div></div>
+<p id="count" role="status" aria-live="polite">Показано 52 из 52 изображений</p>
+<section class="grid" aria-label="Изображения референсов"><article class="card" data-tags="original" data-search="исходный макет рабочего пространства source/topic-note-1440-original.jpg">
+  <a class="preview" href="source/topic-note-1440-original.jpg" target="_blank" rel="noopener" aria-label="Исходный макет рабочего пространства - открыть изображение">
+    <img src="source/topic-note-1440-original.jpg" alt="Исходный макет рабочего пространства" loading="lazy" width="1280" height="910">
+  </a>
+  <div class="card-body"><div class="tags"><span>Исходник</span></div>
+    <h2><a href="source/topic-note-1440-original.jpg" target="_blank" rel="noopener">Исходный макет рабочего пространства</a></h2>
+    <p>1280 × 910 px <span aria-hidden="true">·</span> Визуальный референс</p>
+    <code>topic-note-1440-original.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="главная, недавние темы, очередь обработки, избранное screenshots/01-home-desktop.jpg">
+  <a class="preview" href="screenshots/01-home-desktop.jpg" target="_blank" rel="noopener" aria-label="Главная, недавние темы, очередь обработки, избранное - открыть изображение">
+    <img src="screenshots/01-home-desktop.jpg" alt="Главная, недавние темы, очередь обработки, избранное" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/01-home-desktop.jpg" target="_blank" rel="noopener">Главная, недавние темы, очередь обработки, избранное</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 01</p>
+    <code>01-home-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="общая библиотека по предметам и папкам screenshots/02-library-desktop.jpg">
+  <a class="preview" href="screenshots/02-library-desktop.jpg" target="_blank" rel="noopener" aria-label="Общая библиотека по предметам и папкам - открыть изображение">
+    <img src="screenshots/02-library-desktop.jpg" alt="Общая библиотека по предметам и папкам" loading="lazy" width="1424" height="1835">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/02-library-desktop.jpg" target="_blank" rel="noopener">Общая библиотека по предметам и папкам</a></h2>
+    <p>1424 × 1835 px <span aria-hidden="true">·</span> № 02</p>
+    <code>02-library-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="список тем screenshots/03-topics-desktop.jpg">
+  <a class="preview" href="screenshots/03-topics-desktop.jpg" target="_blank" rel="noopener" aria-label="Список тем - открыть изображение">
+    <img src="screenshots/03-topics-desktop.jpg" alt="Список тем" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/03-topics-desktop.jpg" target="_blank" rel="noopener">Список тем</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 03</p>
+    <code>03-topics-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="список конспектов и помощник screenshots/04-notes-desktop.jpg">
+  <a class="preview" href="screenshots/04-notes-desktop.jpg" target="_blank" rel="noopener" aria-label="Список конспектов и помощник - открыть изображение">
+    <img src="screenshots/04-notes-desktop.jpg" alt="Список конспектов и помощник" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/04-notes-desktop.jpg" target="_blank" rel="noopener">Список конспектов и помощник</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 04</p>
+    <code>04-notes-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop quiz" data-search="список тестов и слабые темы screenshots/05-tests-desktop.jpg">
+  <a class="preview" href="screenshots/05-tests-desktop.jpg" target="_blank" rel="noopener" aria-label="Список тестов и слабые темы - открыть изображение">
+    <img src="screenshots/05-tests-desktop.jpg" alt="Список тестов и слабые темы" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Тест</span></div>
+    <h2><a href="screenshots/05-tests-desktop.jpg" target="_blank" rel="noopener">Список тестов и слабые темы</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 05</p>
+    <code>05-tests-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="текущее избранное screenshots/06-favorites-desktop.jpg">
+  <a class="preview" href="screenshots/06-favorites-desktop.jpg" target="_blank" rel="noopener" aria-label="Текущее избранное - открыть изображение">
+    <img src="screenshots/06-favorites-desktop.jpg" alt="Текущее избранное" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/06-favorites-desktop.jpg" target="_blank" rel="noopener">Текущее избранное</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 06</p>
+    <code>06-favorites-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="профиль, программы, обучение и хранилище screenshots/07-settings-desktop.jpg">
+  <a class="preview" href="screenshots/07-settings-desktop.jpg" target="_blank" rel="noopener" aria-label="Профиль, программы, обучение и хранилище - открыть изображение">
+    <img src="screenshots/07-settings-desktop.jpg" alt="Профиль, программы, обучение и хранилище" loading="lazy" width="1424" height="1475">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/07-settings-desktop.jpg" target="_blank" rel="noopener">Профиль, программы, обучение и хранилище</a></h2>
+    <p>1424 × 1475 px <span aria-hidden="true">·</span> № 07</p>
+    <code>07-settings-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog" data-search="новая программа обучения screenshots/08-programme-dialog.jpg">
+  <a class="preview" href="screenshots/08-programme-dialog.jpg" target="_blank" rel="noopener" aria-label="Новая программа обучения - открыть изображение">
+    <img src="screenshots/08-programme-dialog.jpg" alt="Новая программа обучения" loading="lazy" width="1424" height="1475">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span></div>
+    <h2><a href="screenshots/08-programme-dialog.jpg" target="_blank" rel="noopener">Новая программа обучения</a></h2>
+    <p>1424 × 1475 px <span aria-hidden="true">·</span> № 08</p>
+    <code>08-programme-dialog.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog" data-search="новая папка и настройка приватности screenshots/09-folder-dialog.jpg">
+  <a class="preview" href="screenshots/09-folder-dialog.jpg" target="_blank" rel="noopener" aria-label="Новая папка и настройка приватности - открыть изображение">
+    <img src="screenshots/09-folder-dialog.jpg" alt="Новая папка и настройка приватности" loading="lazy" width="1424" height="1986">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span></div>
+    <h2><a href="screenshots/09-folder-dialog.jpg" target="_blank" rel="noopener">Новая папка и настройка приватности</a></h2>
+    <p>1424 × 1986 px <span aria-hidden="true">·</span> № 09</p>
+    <code>09-folder-dialog.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog" data-search="новый учебный предмет screenshots/10-subject-dialog.jpg">
+  <a class="preview" href="screenshots/10-subject-dialog.jpg" target="_blank" rel="noopener" aria-label="Новый учебный предмет - открыть изображение">
+    <img src="screenshots/10-subject-dialog.jpg" alt="Новый учебный предмет" loading="lazy" width="1424" height="1986">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span></div>
+    <h2><a href="screenshots/10-subject-dialog.jpg" target="_blank" rel="noopener">Новый учебный предмет</a></h2>
+    <p>1424 × 1986 px <span aria-hidden="true">·</span> № 10</p>
+    <code>10-subject-dialog.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="личные материалы в таблице screenshots/11-library-mine-table.jpg">
+  <a class="preview" href="screenshots/11-library-mine-table.jpg" target="_blank" rel="noopener" aria-label="Личные материалы в таблице - открыть изображение">
+    <img src="screenshots/11-library-mine-table.jpg" alt="Личные материалы в таблице" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/11-library-mine-table.jpg" target="_blank" rel="noopener">Личные материалы в таблице</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 11</p>
+    <code>11-library-mine-table.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="личные материалы в карточках screenshots/12-library-mine-cards.jpg">
+  <a class="preview" href="screenshots/12-library-mine-cards.jpg" target="_blank" rel="noopener" aria-label="Личные материалы в карточках - открыть изображение">
+    <img src="screenshots/12-library-mine-cards.jpg" alt="Личные материалы в карточках" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/12-library-mine-cards.jpg" target="_blank" rel="noopener">Личные материалы в карточках</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 12</p>
+    <code>12-library-mine-cards.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog" data-search="добавление файлов screenshots/13-upload-files.jpg">
+  <a class="preview" href="screenshots/13-upload-files.jpg" target="_blank" rel="noopener" aria-label="Добавление файлов - открыть изображение">
+    <img src="screenshots/13-upload-files.jpg" alt="Добавление файлов" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span></div>
+    <h2><a href="screenshots/13-upload-files.jpg" target="_blank" rel="noopener">Добавление файлов</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 13</p>
+    <code>13-upload-files.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog" data-search="добавление ссылки screenshots/14-upload-link.jpg">
+  <a class="preview" href="screenshots/14-upload-link.jpg" target="_blank" rel="noopener" aria-label="Добавление ссылки - открыть изображение">
+    <img src="screenshots/14-upload-link.jpg" alt="Добавление ссылки" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span></div>
+    <h2><a href="screenshots/14-upload-link.jpg" target="_blank" rel="noopener">Добавление ссылки</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 14</p>
+    <code>14-upload-link.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog" data-search="добавление текста screenshots/15-upload-text.jpg">
+  <a class="preview" href="screenshots/15-upload-text.jpg" target="_blank" rel="noopener" aria-label="Добавление текста - открыть изображение">
+    <img src="screenshots/15-upload-text.jpg" alt="Добавление текста" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span></div>
+    <h2><a href="screenshots/15-upload-text.jpg" target="_blank" rel="noopener">Добавление текста</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 15</p>
+    <code>15-upload-text.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="конспект, оглавление, цитаты и помощник screenshots/16-topic-note.jpg">
+  <a class="preview" href="screenshots/16-topic-note.jpg" target="_blank" rel="noopener" aria-label="Конспект, оглавление, цитаты и помощник - открыть изображение">
+    <img src="screenshots/16-topic-note.jpg" alt="Конспект, оглавление, цитаты и помощник" loading="lazy" width="1424" height="1337">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/16-topic-note.jpg" target="_blank" rel="noopener">Конспект, оглавление, цитаты и помощник</a></h2>
+    <p>1424 × 1337 px <span aria-hidden="true">·</span> № 16</p>
+    <code>16-topic-note.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog" data-search="редактирование раздела конспекта screenshots/17-note-edit.jpg">
+  <a class="preview" href="screenshots/17-note-edit.jpg" target="_blank" rel="noopener" aria-label="Редактирование раздела конспекта - открыть изображение">
+    <img src="screenshots/17-note-edit.jpg" alt="Редактирование раздела конспекта" loading="lazy" width="1424" height="1382">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span></div>
+    <h2><a href="screenshots/17-note-edit.jpg" target="_blank" rel="noopener">Редактирование раздела конспекта</a></h2>
+    <p>1424 × 1382 px <span aria-hidden="true">·</span> № 17</p>
+    <code>17-note-edit.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="обзор темы screenshots/18-topic-overview.jpg">
+  <a class="preview" href="screenshots/18-topic-overview.jpg" target="_blank" rel="noopener" aria-label="Обзор темы - открыть изображение">
+    <img src="screenshots/18-topic-overview.jpg" alt="Обзор темы" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/18-topic-overview.jpg" target="_blank" rel="noopener">Обзор темы</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 18</p>
+    <code>18-topic-overview.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="источники темы screenshots/19-topic-sources.jpg">
+  <a class="preview" href="screenshots/19-topic-sources.jpg" target="_blank" rel="noopener" aria-label="Источники темы - открыть изображение">
+    <img src="screenshots/19-topic-sources.jpg" alt="Источники темы" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/19-topic-sources.jpg" target="_blank" rel="noopener">Источники темы</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 19</p>
+    <code>19-topic-sources.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="транскрипция и поиск по ней screenshots/20-topic-transcript.jpg">
+  <a class="preview" href="screenshots/20-topic-transcript.jpg" target="_blank" rel="noopener" aria-label="Транскрипция и поиск по ней - открыть изображение">
+    <img src="screenshots/20-topic-transcript.jpg" alt="Транскрипция и поиск по ней" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/20-topic-transcript.jpg" target="_blank" rel="noopener">Транскрипция и поиск по ней</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 20</p>
+    <code>20-topic-transcript.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog" data-search="выбор локальной модели транскрибации screenshots/21-transcribe-dialog.jpg">
+  <a class="preview" href="screenshots/21-transcribe-dialog.jpg" target="_blank" rel="noopener" aria-label="Выбор локальной модели транскрибации - открыть изображение">
+    <img src="screenshots/21-transcribe-dialog.jpg" alt="Выбор локальной модели транскрибации" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span></div>
+    <h2><a href="screenshots/21-transcribe-dialog.jpg" target="_blank" rel="noopener">Выбор локальной модели транскрибации</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 21</p>
+    <code>21-transcribe-dialog.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop quiz" data-search="вкладка теста до создания варианта screenshots/22-topic-test.jpg">
+  <a class="preview" href="screenshots/22-topic-test.jpg" target="_blank" rel="noopener" aria-label="Вкладка теста до создания варианта - открыть изображение">
+    <img src="screenshots/22-topic-test.jpg" alt="Вкладка теста до создания варианта" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Тест</span></div>
+    <h2><a href="screenshots/22-topic-test.jpg" target="_blank" rel="noopener">Вкладка теста до создания варианта</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 22</p>
+    <code>22-topic-test.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop dialog quiz" data-search="настройки варианта теста screenshots/23-quiz-settings.jpg">
+  <a class="preview" href="screenshots/23-quiz-settings.jpg" target="_blank" rel="noopener" aria-label="Настройки варианта теста - открыть изображение">
+    <img src="screenshots/23-quiz-settings.jpg" alt="Настройки варианта теста" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Диалог</span><span>Тест</span></div>
+    <h2><a href="screenshots/23-quiz-settings.jpg" target="_blank" rel="noopener">Настройки варианта теста</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 23</p>
+    <code>23-quiz-settings.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="ранее отмеченные материалы screenshots/24-favorites-archived.jpg">
+  <a class="preview" href="screenshots/24-favorites-archived.jpg" target="_blank" rel="noopener" aria-label="Ранее отмеченные материалы - открыть изображение">
+    <img src="screenshots/24-favorites-archived.jpg" alt="Ранее отмеченные материалы" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/24-favorites-archived.jpg" target="_blank" rel="noopener">Ранее отмеченные материалы</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 24</p>
+    <code>24-favorites-archived.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="ответ помощника со ссылками на материалы screenshots/25-site-assistant-answer.jpg">
+  <a class="preview" href="screenshots/25-site-assistant-answer.jpg" target="_blank" rel="noopener" aria-label="Ответ помощника со ссылками на материалы - открыть изображение">
+    <img src="screenshots/25-site-assistant-answer.jpg" alt="Ответ помощника со ссылками на материалы" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/25-site-assistant-answer.jpg" target="_blank" rel="noopener">Ответ помощника со ссылками на материалы</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 25</p>
+    <code>25-site-assistant-answer.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop" data-search="текущий демо-конспект темы «клеточное дыхание»; не использовать как образец корректного loading-состояния screenshots/26-note-pending.jpg">
+  <a class="preview" href="screenshots/26-note-pending.jpg" target="_blank" rel="noopener" aria-label="Текущий демо-конспект темы «Клеточное дыхание»; не использовать как образец корректного loading-состояния - открыть изображение">
+    <img src="screenshots/26-note-pending.jpg" alt="Текущий демо-конспект темы «Клеточное дыхание»; не использовать как образец корректного loading-состояния" loading="lazy" width="1424" height="1337">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span></div>
+    <h2><a href="screenshots/26-note-pending.jpg" target="_blank" rel="noopener">Текущий демо-конспект темы «Клеточное дыхание»; не использовать как образец корректного loading-состояния</a></h2>
+    <p>1424 × 1337 px <span aria-hidden="true">·</span> № 26</p>
+    <code>26-note-pending.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="главная screenshots/27-mobile-home.jpg">
+  <a class="preview" href="screenshots/27-mobile-home.jpg" target="_blank" rel="noopener" aria-label="Главная - открыть изображение">
+    <img src="screenshots/27-mobile-home.jpg" alt="Главная" loading="lazy" width="374" height="1160">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/27-mobile-home.jpg" target="_blank" rel="noopener">Главная</a></h2>
+    <p>374 × 1160 px <span aria-hidden="true">·</span> № 27</p>
+    <code>27-mobile-home.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="мобильная навигация screenshots/28-mobile-navigation.jpg">
+  <a class="preview" href="screenshots/28-mobile-navigation.jpg" target="_blank" rel="noopener" aria-label="Мобильная навигация - открыть изображение">
+    <img src="screenshots/28-mobile-navigation.jpg" alt="Мобильная навигация" loading="lazy" width="374" height="1160">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/28-mobile-navigation.jpg" target="_blank" rel="noopener">Мобильная навигация</a></h2>
+    <p>374 × 1160 px <span aria-hidden="true">·</span> № 28</p>
+    <code>28-mobile-navigation.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="общая библиотека screenshots/29-mobile-library.jpg">
+  <a class="preview" href="screenshots/29-mobile-library.jpg" target="_blank" rel="noopener" aria-label="Общая библиотека - открыть изображение">
+    <img src="screenshots/29-mobile-library.jpg" alt="Общая библиотека" loading="lazy" width="374" height="3198">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/29-mobile-library.jpg" target="_blank" rel="noopener">Общая библиотека</a></h2>
+    <p>374 × 3198 px <span aria-hidden="true">·</span> № 29</p>
+    <code>29-mobile-library.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="конспект screenshots/30-mobile-note.jpg">
+  <a class="preview" href="screenshots/30-mobile-note.jpg" target="_blank" rel="noopener" aria-label="Конспект - открыть изображение">
+    <img src="screenshots/30-mobile-note.jpg" alt="Конспект" loading="lazy" width="387" height="1892">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/30-mobile-note.jpg" target="_blank" rel="noopener">Конспект</a></h2>
+    <p>387 × 1892 px <span aria-hidden="true">·</span> № 30</p>
+    <code>30-mobile-note.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="помощник темы screenshots/31-mobile-assistant.jpg">
+  <a class="preview" href="screenshots/31-mobile-assistant.jpg" target="_blank" rel="noopener" aria-label="Помощник темы - открыть изображение">
+    <img src="screenshots/31-mobile-assistant.jpg" alt="Помощник темы" loading="lazy" width="387" height="1892">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/31-mobile-assistant.jpg" target="_blank" rel="noopener">Помощник темы</a></h2>
+    <p>387 × 1892 px <span aria-hidden="true">·</span> № 31</p>
+    <code>31-mobile-assistant.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile dialog" data-search="добавление материала screenshots/32-mobile-upload.jpg">
+  <a class="preview" href="screenshots/32-mobile-upload.jpg" target="_blank" rel="noopener" aria-label="Добавление материала - открыть изображение">
+    <img src="screenshots/32-mobile-upload.jpg" alt="Добавление материала" loading="lazy" width="387" height="1892">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span><span>Диалог</span></div>
+    <h2><a href="screenshots/32-mobile-upload.jpg" target="_blank" rel="noopener">Добавление материала</a></h2>
+    <p>387 × 1892 px <span aria-hidden="true">·</span> № 32</p>
+    <code>32-mobile-upload.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile quiz" data-search="вкладка теста screenshots/33-mobile-test.jpg">
+  <a class="preview" href="screenshots/33-mobile-test.jpg" target="_blank" rel="noopener" aria-label="Вкладка теста - открыть изображение">
+    <img src="screenshots/33-mobile-test.jpg" alt="Вкладка теста" loading="lazy" width="387" height="924">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span><span>Тест</span></div>
+    <h2><a href="screenshots/33-mobile-test.jpg" target="_blank" rel="noopener">Вкладка теста</a></h2>
+    <p>387 × 924 px <span aria-hidden="true">·</span> № 33</p>
+    <code>33-mobile-test.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile dialog quiz" data-search="настройки теста screenshots/34-mobile-quiz-settings.jpg">
+  <a class="preview" href="screenshots/34-mobile-quiz-settings.jpg" target="_blank" rel="noopener" aria-label="Настройки теста - открыть изображение">
+    <img src="screenshots/34-mobile-quiz-settings.jpg" alt="Настройки теста" loading="lazy" width="387" height="924">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span><span>Диалог</span><span>Тест</span></div>
+    <h2><a href="screenshots/34-mobile-quiz-settings.jpg" target="_blank" rel="noopener">Настройки теста</a></h2>
+    <p>387 × 924 px <span aria-hidden="true">·</span> № 34</p>
+    <code>34-mobile-quiz-settings.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="темы screenshots/35-mobile-topics.jpg">
+  <a class="preview" href="screenshots/35-mobile-topics.jpg" target="_blank" rel="noopener" aria-label="Темы - открыть изображение">
+    <img src="screenshots/35-mobile-topics.jpg" alt="Темы" loading="lazy" width="374" height="900">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/35-mobile-topics.jpg" target="_blank" rel="noopener">Темы</a></h2>
+    <p>374 × 900 px <span aria-hidden="true">·</span> № 35</p>
+    <code>35-mobile-topics.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="конспекты screenshots/36-mobile-notes.jpg">
+  <a class="preview" href="screenshots/36-mobile-notes.jpg" target="_blank" rel="noopener" aria-label="Конспекты - открыть изображение">
+    <img src="screenshots/36-mobile-notes.jpg" alt="Конспекты" loading="lazy" width="374" height="900">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/36-mobile-notes.jpg" target="_blank" rel="noopener">Конспекты</a></h2>
+    <p>374 × 900 px <span aria-hidden="true">·</span> № 36</p>
+    <code>36-mobile-notes.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile quiz" data-search="тесты screenshots/37-mobile-tests.jpg">
+  <a class="preview" href="screenshots/37-mobile-tests.jpg" target="_blank" rel="noopener" aria-label="Тесты - открыть изображение">
+    <img src="screenshots/37-mobile-tests.jpg" alt="Тесты" loading="lazy" width="374" height="1011">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span><span>Тест</span></div>
+    <h2><a href="screenshots/37-mobile-tests.jpg" target="_blank" rel="noopener">Тесты</a></h2>
+    <p>374 × 1011 px <span aria-hidden="true">·</span> № 37</p>
+    <code>37-mobile-tests.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="избранное screenshots/38-mobile-favorites.jpg">
+  <a class="preview" href="screenshots/38-mobile-favorites.jpg" target="_blank" rel="noopener" aria-label="Избранное - открыть изображение">
+    <img src="screenshots/38-mobile-favorites.jpg" alt="Избранное" loading="lazy" width="390" height="844">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/38-mobile-favorites.jpg" target="_blank" rel="noopener">Избранное</a></h2>
+    <p>390 × 844 px <span aria-hidden="true">·</span> № 38</p>
+    <code>38-mobile-favorites.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="настройки screenshots/39-mobile-settings.jpg">
+  <a class="preview" href="screenshots/39-mobile-settings.jpg" target="_blank" rel="noopener" aria-label="Настройки - открыть изображение">
+    <img src="screenshots/39-mobile-settings.jpg" alt="Настройки" loading="lazy" width="374" height="1592">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/39-mobile-settings.jpg" target="_blank" rel="noopener">Настройки</a></h2>
+    <p>374 × 1592 px <span aria-hidden="true">·</span> № 39</p>
+    <code>39-mobile-settings.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="транскрипция screenshots/40-mobile-transcript.jpg">
+  <a class="preview" href="screenshots/40-mobile-transcript.jpg" target="_blank" rel="noopener" aria-label="Транскрипция - открыть изображение">
+    <img src="screenshots/40-mobile-transcript.jpg" alt="Транскрипция" loading="lazy" width="387" height="1576">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/40-mobile-transcript.jpg" target="_blank" rel="noopener">Транскрипция</a></h2>
+    <p>387 × 1576 px <span aria-hidden="true">·</span> № 40</p>
+    <code>40-mobile-transcript.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile" data-search="источники screenshots/41-mobile-sources.jpg">
+  <a class="preview" href="screenshots/41-mobile-sources.jpg" target="_blank" rel="noopener" aria-label="Источники - открыть изображение">
+    <img src="screenshots/41-mobile-sources.jpg" alt="Источники" loading="lazy" width="387" height="900">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span></div>
+    <h2><a href="screenshots/41-mobile-sources.jpg" target="_blank" rel="noopener">Источники</a></h2>
+    <p>387 × 900 px <span aria-hidden="true">·</span> № 41</p>
+    <code>41-mobile-sources.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="tablet" data-search="конспект на планшетной ширине 1024 × 768 screenshots/42-tablet-note.jpg">
+  <a class="preview" href="screenshots/42-tablet-note.jpg" target="_blank" rel="noopener" aria-label="Конспект на планшетной ширине 1024 × 768 - открыть изображение">
+    <img src="screenshots/42-tablet-note.jpg" alt="Конспект на планшетной ширине 1024 × 768" loading="lazy" width="1008" height="1369">
+  </a>
+  <div class="card-body"><div class="tags"><span>Планшет</span></div>
+    <h2><a href="screenshots/42-tablet-note.jpg" target="_blank" rel="noopener">Конспект на планшетной ширине 1024 × 768</a></h2>
+    <p>1008 × 1369 px <span aria-hidden="true">·</span> № 42</p>
+    <code>42-tablet-note.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop quiz" data-search="первый вопрос с одним вариантом ответа, 1440 × 1024 screenshots/43-quiz-question-desktop.jpg">
+  <a class="preview" href="screenshots/43-quiz-question-desktop.jpg" target="_blank" rel="noopener" aria-label="Первый вопрос с одним вариантом ответа, 1440 × 1024 - открыть изображение">
+    <img src="screenshots/43-quiz-question-desktop.jpg" alt="Первый вопрос с одним вариантом ответа, 1440 × 1024" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Тест</span></div>
+    <h2><a href="screenshots/43-quiz-question-desktop.jpg" target="_blank" rel="noopener">Первый вопрос с одним вариантом ответа, 1440 × 1024</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 43</p>
+    <code>43-quiz-question-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile quiz" data-search="тот же вопрос, мобильный viewport 390 × 844 screenshots/44-quiz-question-mobile.jpg">
+  <a class="preview" href="screenshots/44-quiz-question-mobile.jpg" target="_blank" rel="noopener" aria-label="Тот же вопрос, мобильный viewport 390 × 844 - открыть изображение">
+    <img src="screenshots/44-quiz-question-mobile.jpg" alt="Тот же вопрос, мобильный viewport 390 × 844" loading="lazy" width="387" height="952">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span><span>Тест</span></div>
+    <h2><a href="screenshots/44-quiz-question-mobile.jpg" target="_blank" rel="noopener">Тот же вопрос, мобильный viewport 390 × 844</a></h2>
+    <p>387 × 952 px <span aria-hidden="true">·</span> № 44</p>
+    <code>44-quiz-question-mobile.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop quiz" data-search="вопрос с несколькими правильными вариантами screenshots/45-quiz-multiple-desktop.jpg">
+  <a class="preview" href="screenshots/45-quiz-multiple-desktop.jpg" target="_blank" rel="noopener" aria-label="Вопрос с несколькими правильными вариантами - открыть изображение">
+    <img src="screenshots/45-quiz-multiple-desktop.jpg" alt="Вопрос с несколькими правильными вариантами" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Тест</span></div>
+    <h2><a href="screenshots/45-quiz-multiple-desktop.jpg" target="_blank" rel="noopener">Вопрос с несколькими правильными вариантами</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 45</p>
+    <code>45-quiz-multiple-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop quiz" data-search="восстановленная после перезагрузки попытка, вопрос 7 из 10 screenshots/46-quiz-resumed-desktop.jpg">
+  <a class="preview" href="screenshots/46-quiz-resumed-desktop.jpg" target="_blank" rel="noopener" aria-label="Восстановленная после перезагрузки попытка, вопрос 7 из 10 - открыть изображение">
+    <img src="screenshots/46-quiz-resumed-desktop.jpg" alt="Восстановленная после перезагрузки попытка, вопрос 7 из 10" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Тест</span></div>
+    <h2><a href="screenshots/46-quiz-resumed-desktop.jpg" target="_blank" rel="noopener">Восстановленная после перезагрузки попытка, вопрос 7 из 10</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 46</p>
+    <code>46-quiz-resumed-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop quiz" data-search="результат 8 из 10, 80%, время 02:10 screenshots/47-quiz-result-desktop.jpg">
+  <a class="preview" href="screenshots/47-quiz-result-desktop.jpg" target="_blank" rel="noopener" aria-label="Результат 8 из 10, 80%, время 02:10 - открыть изображение">
+    <img src="screenshots/47-quiz-result-desktop.jpg" alt="Результат 8 из 10, 80%, время 02:10" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Тест</span></div>
+    <h2><a href="screenshots/47-quiz-result-desktop.jpg" target="_blank" rel="noopener">Результат 8 из 10, 80%, время 02:10</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 47</p>
+    <code>47-quiz-result-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop quiz" data-search="раскрытый разбор ошибочного ответа screenshots/48-quiz-review-desktop.jpg">
+  <a class="preview" href="screenshots/48-quiz-review-desktop.jpg" target="_blank" rel="noopener" aria-label="Раскрытый разбор ошибочного ответа - открыть изображение">
+    <img src="screenshots/48-quiz-review-desktop.jpg" alt="Раскрытый разбор ошибочного ответа" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Тест</span></div>
+    <h2><a href="screenshots/48-quiz-review-desktop.jpg" target="_blank" rel="noopener">Раскрытый разбор ошибочного ответа</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 48</p>
+    <code>48-quiz-review-desktop.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile quiz" data-search="разбор ошибки на мобильной ширине screenshots/49-quiz-review-mobile.jpg">
+  <a class="preview" href="screenshots/49-quiz-review-mobile.jpg" target="_blank" rel="noopener" aria-label="Разбор ошибки на мобильной ширине - открыть изображение">
+    <img src="screenshots/49-quiz-review-mobile.jpg" alt="Разбор ошибки на мобильной ширине" loading="lazy" width="387" height="1338">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span><span>Тест</span></div>
+    <h2><a href="screenshots/49-quiz-review-mobile.jpg" target="_blank" rel="noopener">Разбор ошибки на мобильной ширине</a></h2>
+    <p>387 × 1338 px <span aria-hidden="true">·</span> № 49</p>
+    <code>49-quiz-review-mobile.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="mobile quiz" data-search="результат на мобильной ширине screenshots/50-quiz-result-mobile.jpg">
+  <a class="preview" href="screenshots/50-quiz-result-mobile.jpg" target="_blank" rel="noopener" aria-label="Результат на мобильной ширине - открыть изображение">
+    <img src="screenshots/50-quiz-result-mobile.jpg" alt="Результат на мобильной ширине" loading="lazy" width="387" height="1151">
+  </a>
+  <div class="card-body"><div class="tags"><span>Мобильный</span><span>Тест</span></div>
+    <h2><a href="screenshots/50-quiz-result-mobile.jpg" target="_blank" rel="noopener">Результат на мобильной ширине</a></h2>
+    <p>387 × 1151 px <span aria-hidden="true">·</span> № 50</p>
+    <code>50-quiz-result-mobile.jpg</code>
+  </div>
+</article>
+<article class="card" data-tags="desktop quiz" data-search="история с результатом 80% после повторной загрузки screenshots/51-quiz-history-desktop.jpg">
+  <a class="preview" href="screenshots/51-quiz-history-desktop.jpg" target="_blank" rel="noopener" aria-label="История с результатом 80% после повторной загрузки - открыть изображение">
+    <img src="screenshots/51-quiz-history-desktop.jpg" alt="История с результатом 80% после повторной загрузки" loading="lazy" width="1440" height="1024">
+  </a>
+  <div class="card-body"><div class="tags"><span>Desktop</span><span>Тест</span></div>
+    <h2><a href="screenshots/51-quiz-history-desktop.jpg" target="_blank" rel="noopener">История с результатом 80% после повторной загрузки</a></h2>
+    <p>1440 × 1024 px <span aria-hidden="true">·</span> № 51</p>
+    <code>51-quiz-history-desktop.jpg</code>
+  </div>
+</article></section>
+<p class="empty" id="empty" hidden>Ничего не найдено. Измените запрос или выберите группу «Все».</p>
+<footer>Комплект работает локально без сервера, внешних шрифтов, библиотек и запросов. Файлы 01-42 сохранены из предыдущего набора; 43-51 добавлены 4 октября. Размеры viewport и размеры полного снимка могут различаться. Документы о коде содержат ссылки, действующие внутри исходного проекта.</footer>
+</main>
+<script>
+const search=document.getElementById('search');
+const cards=Array.from(document.querySelectorAll('.card'));
+const buttons=Array.from(document.querySelectorAll('[data-filter]'));
+let filter='all';
+function update(){
+  const query=search.value.trim().toLocaleLowerCase('ru');
+  let count=0;
+  for(const card of cards){
+    const visible=(filter==='all'||card.dataset.tags.split(' ').includes(filter))&&card.dataset.search.includes(query);
+    card.hidden=!visible;if(visible)count++;
+  }
+  document.getElementById('count').textContent='Показано '+count+' из '+cards.length+' изображений';
+  document.getElementById('empty').hidden=count!==0;
+}
+for(const button of buttons)button.addEventListener('click',()=>{
+  filter=button.dataset.filter;
+  for(const other of buttons)other.setAttribute('aria-pressed',String(other===button));
+  update();
+});
+search.addEventListener('input',update);
+</script></body></html>
