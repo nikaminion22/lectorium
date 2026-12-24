@@ -8,7 +8,7 @@ import { Button, IconButton } from "./ui";
 import { Dialog } from "./dialog";
 
 /**
- * Раскладка страницы с постоянной колонкой помощника справа — та же сетка,
+ * Раскладка страницы с постоянной колонкой помощника справа - та же сетка,
  * что и в рабочем пространстве темы. Ниже 1280 px помощник становится drawer.
  */
 export function WithAssistant({ children }: { children: ReactNode }) {

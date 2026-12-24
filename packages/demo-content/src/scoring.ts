@@ -5,7 +5,7 @@ import type { Question } from "@zachetka/contracts";
  * должен считаться одинаково и на клиенте, и позже на сервере.
  *
  * Для вопроса с несколькими правильными вариантами засчитывается только
- * полное совпадение множеств — частичный выбор ответом не считается.
+ * полное совпадение множеств - частичный выбор ответом не считается.
  */
 export function isAnswerCorrect(question: Question, selected: readonly string[]): boolean {
   const correct = question.options.filter((option) => option.isCorrect).map((option) => option.id);

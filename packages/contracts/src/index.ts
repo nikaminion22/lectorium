@@ -49,7 +49,7 @@ export interface Subject {
 }
 
 /**
- * Программа обучения — именованный набор предметов: «Прикладная информатика, 1 курс».
+ * Программа обучения - именованный набор предметов: «Прикладная информатика, 1 курс».
  * Пользователь выбирает свою программу, и библиотека показывает её предметы.
  */
 export interface StudyProgramme {
@@ -66,7 +66,7 @@ export interface Source {
   workspaceId: string;
   title: string;
   kind: SourceKind;
-  /** «24:15» для медиа, «8.4 МБ» для файлов, «стр. 84–92» для срезов книги. */
+  /** «24:15» для медиа, «8.4 МБ» для файлов, «стр. 84-92» для срезов книги. */
   meta: string;
   sizeLabel: string;
   status: ProcessingStatus;
@@ -168,7 +168,7 @@ export interface Quiz {
   workspaceId: string;
   topicId: string;
   version: number;
-  /** Сохраняемый seed — тот же seed обязан дать тот же порядок. */
+  /** Сохраняемый seed - тот же seed обязан дать тот же порядок. */
   seed: string;
   settings: QuizSettings;
   questions: Question[];
@@ -221,7 +221,7 @@ export interface AssistantMessage {
 
 /* --------------------------- Общая библиотека --------------------------- */
 
-/** Приватная папка видна только владельцу, публичная — всем пользователям. */
+/** Приватная папка видна только владельцу, публичная - всем пользователям. */
 export type LibraryVisibility = "public" | "private";
 
 export interface LibraryFolder {

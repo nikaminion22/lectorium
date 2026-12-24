@@ -32,7 +32,7 @@ test.describe("Конспект", () => {
     await page.goto("/topics/topic-photosynthesis?tab=note");
 
     await expect(page.locator("#kratko").locator("p").first()).toContainText(
-      "Фотосинтез — процесс",
+      "Фотосинтез - процесс",
     );
   });
 

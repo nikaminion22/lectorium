@@ -35,7 +35,7 @@ export const SOURCES: Source[] = [
   {
     id: "src-lecture-3",
     workspaceId: WORKSPACE_ID,
-    title: "Лекция 3 — Фотосинтез.mp4",
+    title: "Лекция 3. Фотосинтез.mp4",
     kind: "video",
     meta: "24:15",
     sizeLabel: "480 МБ",
@@ -47,9 +47,9 @@ export const SOURCES: Source[] = [
   {
     id: "src-chapter-5",
     workspaceId: WORKSPACE_ID,
-    title: "Глава 5 — Биология растений.pdf",
+    title: "Глава 5 - Биология растений.pdf",
     kind: "pdf",
-    meta: "стр. 84–92",
+    meta: "стр. 84-92",
     sizeLabel: "8.4 МБ",
     status: "ready",
     topicId: "topic-photosynthesis",
@@ -71,7 +71,7 @@ export const SOURCES: Source[] = [
   {
     id: "src-lecture-4",
     workspaceId: WORKSPACE_ID,
-    title: "Лекция 4 — Дыхание.mp4",
+    title: "Лекция 4 - Дыхание.mp4",
     kind: "video",
     meta: "31:08",
     sizeLabel: "612 МБ",
@@ -109,9 +109,9 @@ export const SOURCES: Source[] = [
   {
     id: "src-chapter-6",
     workspaceId: WORKSPACE_ID,
-    title: "Глава 6 — Энергия клетки.pdf",
+    title: "Глава 6 - Энергия клетки.pdf",
     kind: "pdf",
-    meta: "стр. 93–110",
+    meta: "стр. 93-110",
     sizeLabel: "6.2 МБ",
     status: "ready",
     topicId: "topic-respiration",
@@ -200,7 +200,7 @@ export const PHOTOSYNTHESIS_NOTE: Note = {
       anchor: "kratko",
       heading: "Кратко",
       paragraphs: [
-        "Фотосинтез — процесс, при котором растения, водоросли и некоторые бактерии преобразуют световую энергию в химическую, синтезируя органические вещества из углекислого газа и воды и выделяя кислород. Он происходит в хлоропластах и включает две взаимосвязанные стадии — световую и темновую.",
+        "Фотосинтез - процесс, при котором растения, водоросли и некоторые бактерии преобразуют световую энергию в химическую, синтезируя органические вещества из углекислого газа и воды и выделяя кислород. Он происходит в хлоропластах и включает две взаимосвязанные стадии - световую и темновую.",
       ],
       citationIds: ["cit-l3-1242", "cit-ch5-86", "cit-photo"],
     },
@@ -266,7 +266,7 @@ export const TRANSCRIPT_SEGMENTS: TranscriptSegment[] = [
     startMs: 501_000,
     endMs: 542_000,
     speaker: "Преподаватель",
-    text: "Начнём с пигментов. Хлорофилл — это зелёный пигмент, который поглощает свет преимущественно в синей и красной областях спектра, а зелёный отражает. Именно поэтому листья мы видим зелёными.",
+    text: "Начнём с пигментов. Хлорофилл - это зелёный пигмент, который поглощает свет преимущественно в синей и красной областях спектра, а зелёный отражает. Именно поэтому листья мы видим зелёными.",
   },
   {
     id: "seg-1004",
@@ -274,7 +274,7 @@ export const TRANSCRIPT_SEGMENTS: TranscriptSegment[] = [
     startMs: 604_000,
     endMs: 651_000,
     speaker: "Преподаватель",
-    text: "Хлоропласт устроен так: наружная и внутренняя мембраны, внутри — строма, а в ней система уплощённых мешочков, тилакоидов, собранных в граны.",
+    text: "Хлоропласт устроен так: наружная и внутренняя мембраны, внутри - строма, а в ней система уплощённых мешочков, тилакоидов, собранных в граны.",
   },
   {
     id: "seg-1242",
@@ -282,7 +282,7 @@ export const TRANSCRIPT_SEGMENTS: TranscriptSegment[] = [
     startMs: 762_000,
     endMs: 809_000,
     speaker: "Преподаватель",
-    text: "Итак, определение. Фотосинтез — преобразование световой энергии в химическую с образованием органических веществ из углекислого газа и воды. Побочный, но крайне важный для нас продукт — кислород.",
+    text: "Итак, определение. Фотосинтез - преобразование световой энергии в химическую с образованием органических веществ из углекислого газа и воды. Побочный, но крайне важный для нас продукт - кислород.",
   },
   {
     id: "seg-1503",
@@ -315,8 +315,8 @@ export const ASSISTANT_THREAD: AssistantMessage[] = [
     role: "assistant",
     text: "Потому что в темновой фазе не происходит поглощение света. На этой стадии используются АТФ и НАДФН, которые были получены в световой фазе. Энергия этих молекул расходуется на фиксацию CO₂ и синтез углеводов в цикле Кальвина.",
     citations: [
-      { sourceId: "src-chapter-5", title: "Глава 5 — Биология растений.pdf", locator: "стр. 88" },
-      { sourceId: "src-lecture-3", title: "Лекция 3 — Фотосинтез.mp4", locator: "18:47–19:35" },
+      { sourceId: "src-chapter-5", title: "Глава 5 - Биология растений.pdf", locator: "стр. 88" },
+      { sourceId: "src-lecture-3", title: "Лекция 3. Фотосинтез.mp4", locator: "18:47-19:35" },
     ],
   },
 ];
@@ -356,7 +356,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-2-d", text: "Амилаза", isCorrect: false },
     ],
     explanation:
-      "Рибулозобисфосфаткарбоксилаза (рубиско) присоединяет CO₂ к рибулозобисфосфату — это первая реакция цикла Кальвина.",
+      "Рибулозобисфосфаткарбоксилаза (рубиско) присоединяет CO₂ к рибулозобисфосфату - это первая реакция цикла Кальвина.",
     citationIds: ["cit-ch5-89", "cit-l3-1847"],
   },
   {
@@ -389,7 +389,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-4-c", text: "Продукт фотолиза воды", isCorrect: false },
       { id: "q-4-d", text: "Пигмент жёлтого цвета", isCorrect: false },
     ],
-    explanation: "Тилакоиды — уплощённые мембранные мешочки внутри стромы, собранные в граны.",
+    explanation: "Тилакоиды - уплощённые мембранные мешочки внутри стромы, собранные в граны.",
     citationIds: ["cit-ch5-86"],
   },
   {
@@ -419,7 +419,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-6-d", text: "Из-за высокого содержания воды", isCorrect: false },
     ],
     explanation:
-      "Хлорофилл поглощает синюю и красную области спектра, а зелёную отражает — её и видит глаз.",
+      "Хлорофилл поглощает синюю и красную области спектра, а зелёную отражает - её и видит глаз.",
     citationIds: ["cit-l3-0821"],
   },
   {
@@ -434,7 +434,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-7-d", text: "Вода связывает АТФ", isCorrect: false },
     ],
     explanation:
-      "Фотолиз восполняет электроны в фотосистеме II; побочный продукт реакции — молекулярный кислород.",
+      "Фотолиз восполняет электроны в фотосистеме II; побочный продукт реакции - молекулярный кислород.",
     citationIds: ["cit-ch5-87"],
   },
   {
@@ -462,7 +462,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-9-c", text: "Внутри тилакоида", isCorrect: false },
       { id: "q-9-d", text: "В цитоплазме вне хлоропласта", isCorrect: false },
     ],
-    explanation: "Строма — жидкое содержимое хлоропласта, в котором находятся граны тилакоидов.",
+    explanation: "Строма - жидкое содержимое хлоропласта, в котором находятся граны тилакоидов.",
     citationIds: ["cit-ch5-86"],
   },
   {
@@ -504,7 +504,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-12-c", text: "Рибосомы", isCorrect: false },
       { id: "q-12-d", text: "Ламеллы стромы", isCorrect: false },
     ],
-    explanation: "Кристы — складки внутренней мембраны митохондрии, а стопки тилакоидов называются гранами.",
+    explanation: "Кристы - складки внутренней мембраны митохондрии, а стопки тилакоидов называются гранами.",
     citationIds: ["cit-ch5-86"],
   },
   {
@@ -561,7 +561,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-16-c", text: "Двойная мембрана", isCorrect: true },
       { id: "q-16-d", text: "Клеточная стенка", isCorrect: false },
     ],
-    explanation: "Клеточная стенка — структура самой клетки, а не органеллы.",
+    explanation: "Клеточная стенка - структура самой клетки, а не органеллы.",
     citationIds: ["cit-ch5-86"],
   },
   {
@@ -575,7 +575,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-17-c", text: "Распад хлорофилла", isCorrect: false },
       { id: "q-17-d", text: "Перенос АТФ через мембрану", isCorrect: false },
     ],
-    explanation: "Фотолиз — светозависимое разложение воды на протоны, электроны и кислород.",
+    explanation: "Фотолиз - светозависимое разложение воды на протоны, электроны и кислород.",
     citationIds: ["cit-ch5-87"],
   },
   {
@@ -618,7 +618,7 @@ export const QUESTION_BANK: Question[] = [
       { id: "q-20-c", text: "2H₂O → 2H₂ + O₂", isCorrect: false },
       { id: "q-20-d", text: "CO₂ + H₂O → H₂CO₃", isCorrect: false },
     ],
-    explanation: "Второй вариант — это уравнение клеточного дыхания, обратного фотосинтезу.",
+    explanation: "Второй вариант - это уравнение клеточного дыхания, обратного фотосинтезу.",
     citationIds: ["cit-ch5-86", "cit-l3-1242"],
   },
 ];
@@ -627,10 +627,10 @@ export const FAVORITES: FavoriteEntry[] = [
   {
     id: "fav-1",
     kind: "note",
-    title: "Фотосинтез — конспект",
+    title: "Фотосинтез - конспект",
     subjectTitle: "Биология",
     preview:
-      "Фотосинтез — процесс, при котором растения преобразуют световую энергию в химическую.",
+      "Фотосинтез - процесс, при котором растения преобразуют световую энергию в химическую.",
     meta: "обновлён вчера",
   },
   {
@@ -649,13 +649,13 @@ export const FAVORITES: FavoriteEntry[] = [
   {
     id: "fav-4",
     kind: "source",
-    title: "Лекция 3 — Фотосинтез.mp4",
+    title: "Лекция 3. Фотосинтез.mp4",
     meta: "24:15",
   },
   {
     id: "fav-5",
     kind: "note",
-    title: "Клеточное дыхание — конспект",
+    title: "Клеточное дыхание - конспект",
     subjectTitle: "Биология",
     progressPercent: 34,
   },
@@ -665,7 +665,7 @@ export const FAVORITES: FavoriteEntry[] = [
 
 /**
  * Лекции в общей библиотеке открыты всем пользователям сайта.
- * Скрыть можно только собственную папку — тогда её материалы видит лишь владелец.
+ * Скрыть можно только собственную папку - тогда её материалы видит лишь владелец.
  */
 export const LIBRARY_FOLDERS: LibraryFolder[] = [
   {
@@ -701,7 +701,7 @@ export const LIBRARY_FOLDERS: LibraryFolder[] = [
     ownerId: CURRENT_USER.id,
     ownerName: CURRENT_USER.name,
     visibility: "private",
-    description: "Личная подборка — не видна другим пользователям",
+    description: "Личная подборка - не видна другим пользователям",
   },
 ];
 
@@ -741,13 +741,13 @@ export const LIBRARY_ITEMS: LibraryItem[] = [
     ownerId: "user-sveta",
     ownerName: "Светлана Б.",
     visibility: "public",
-    meta: "стр. 1–64",
+    meta: "стр. 1-64",
     addedAt: "неделю назад",
     savedCount: 41,
   },
   {
     id: "lib-bio-1",
-    title: "Микроорганизмы. Лекция 2 — Бактериальная клетка",
+    title: "Микроорганизмы. Лекция 2 - Бактериальная клетка",
     kind: "video",
     subjectId: "sub-bio",
     folderId: "fold-micro",
@@ -760,7 +760,7 @@ export const LIBRARY_ITEMS: LibraryItem[] = [
   },
   {
     id: "lib-bio-2",
-    title: "Микроорганизмы. Лекция 3 — Вирусы",
+    title: "Микроорганизмы. Лекция 3 - Вирусы",
     kind: "video",
     subjectId: "sub-bio",
     folderId: "fold-micro",
@@ -773,7 +773,7 @@ export const LIBRARY_ITEMS: LibraryItem[] = [
   },
   {
     id: "lib-bio-3",
-    title: "Лекция 3 — Фотосинтез.mp4",
+    title: "Лекция 3. Фотосинтез.mp4",
     kind: "video",
     subjectId: "sub-bio",
     folderId: null,
@@ -793,7 +793,7 @@ export const LIBRARY_ITEMS: LibraryItem[] = [
     ownerId: CURRENT_USER.id,
     ownerName: CURRENT_USER.name,
     visibility: "private",
-    meta: "стр. 1–4",
+    meta: "стр. 1-4",
     addedAt: "сегодня",
     savedCount: 0,
   },
@@ -819,7 +819,7 @@ export const LIBRARY_ITEMS: LibraryItem[] = [
     ownerId: "user-dmitry",
     ownerName: "Дмитрий Р.",
     visibility: "public",
-    meta: "стр. 12–58",
+    meta: "стр. 12-58",
     addedAt: "2 недели назад",
     savedCount: 157,
   },

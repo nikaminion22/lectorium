@@ -167,7 +167,7 @@ export function TopicWorkspace({
         </div>
       </div>
 
-      {/* >=1280: постоянная колонка помощника. Ниже — выдвижная панель. */}
+      {/* >=1280: постоянная колонка помощника. Ниже - выдвижная панель. */}
       <aside className="hidden w-[320px] shrink-0 border-l border-line bg-surface xl:block">
         <div className="sticky top-0 max-h-screen overflow-y-auto thin-scroll">{rightPanel}</div>
       </aside>

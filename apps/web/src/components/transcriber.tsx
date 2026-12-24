@@ -15,7 +15,7 @@ const MODELS = [
   { id: "onnx-community/whisper-small", label: "Точная", size: "~500 МБ" },
 ] as const;
 
-/** Whisper ждёт моно 16 кГц — приводим любой файл к этому виду в браузере. */
+/** Whisper ждёт моно 16 кГц - приводим любой файл к этому виду в браузере. */
 async function decodeToMono16k(file: File): Promise<Float32Array> {
   const buffer = await file.arrayBuffer();
   const context = new AudioContext({ sampleRate: 16000 });

@@ -1,17 +1,17 @@
-# GPT Image 2 — промты для мокапов «Зачётка AI» (web, desktop)
+# GPT Image 2 - промты для мокапов «Зачётка AI» (web, desktop)
 
 > Источник истины: `zachetka_ai_claude_master_prompt.md` + `Референс1.jpg`.
 > Все промты описывают **веб-сайт в окне браузера**, не мобильное приложение.
-> Целевой viewport визуальной проверки — **1440 × 1024**.
+> Целевой viewport визуальной проверки - **1440 × 1024**.
 
 ---
 
 ## 0. Как пользоваться
 
-1. Генерируй **по одному экрану за раз** — мелкий текст держится чище.
+1. Генерируй **по одному экрану за раз** - мелкий текст держится чище.
 2. В каждый промт вставляй блок `STYLE CONTRACT` (§1) и блок `NEGATIVE` (§2) без изменений.
 3. Для серии добавляй в конец: `Keep the exact same design system, sidebar, grid, colors and typography as the previous image.`
-4. Если кириллица рендерится с артефактами — прогони тот же промт с английскими подписями (§16), верстка не изменится.
+4. Если кириллица рендерится с артефактами - прогони тот же промт с английскими подписями (§16), верстка не изменится.
 5. Референс `Референс1.jpg` подавай как image input, где это возможно, с формулировкой:
    `Match the attached reference exactly for composition, density, column widths and typography.`
 
@@ -20,10 +20,10 @@
 ## 1. STYLE CONTRACT (вставлять в каждый промт)
 
 ```
-STYLE CONTRACT — Zachetka AI design system:
+STYLE CONTRACT - Zachetka AI design system:
 - Ultra-detailed UI mockup of a DESKTOP WEB APPLICATION, viewport 1440x1024,
   shown as a clean browser window, straight-on front view, no perspective, no tilt.
-- One continuous working surface split by thin 1px vertical dividers — NOT three floating cards.
+- One continuous working surface split by thin 1px vertical dividers - NOT three floating cards.
 - Grid: 220px left navigation | flexible workspace column | 320px right assistant panel.
 - Colors: page background #F8F8F6, surfaces #FFFFFF, primary text #18191D,
   secondary text #71717A, borders #E7E7E4 (1px, hairline),
@@ -53,14 +53,14 @@ no grid of identical uniform cards, no watermarks.
 
 ---
 
-## 3. Эталонный экран — Конспект (регенерация референса)
+## 3. Эталонный экран - Конспект (регенерация референса)
 
 Используй, чтобы «заякорить» стиль перед остальными экранами.
 
 ```
 [STYLE CONTRACT]
 
-SCREEN: topic workspace, tab "Конспект" — the canonical screen of the product.
+SCREEN: topic workspace, tab "Конспект" - the canonical screen of the product.
 
 LEFT NAV (220px, near-white):
 - Logo: indigo open-book glyph + wordmark "Зачётка AI"
@@ -97,13 +97,13 @@ RIGHT ASSISTANT PANEL (320px, hairline left border):
 - Two-line muted caption: "Отвечает только по материалам темы. Показывает источники для каждого утверждения."
 - A user question bubble, light gray, right aligned
 - An answer block, light gray surface, 5 lines of Russian text
-- Two source rows in bordered boxes: "Глава 5 — Биология растений.pdf / стр. 88"
-  and "Лекция 3 — Фотосинтез.mp4 / 18:47–19:35"
+- Two source rows in bordered boxes: "Глава 5 - Биология растений.pdf / стр. 88"
+  and "Лекция 3. Фотосинтез.mp4 / 18:47-19:35"
 - Two full-width outlined buttons: "Скопировать ответ", and "Это полезно?" with thumbs up and down icons
 - An input field at the bottom: placeholder "Спросить по материалам…" with an indigo send icon,
   muted hint below "Ответы основаны на источниках темы"
 - Section "Источники темы": three file rows with type icons and meta
-  ("Лекция 3 — Фотосинтез.mp4 · 24:15", "Глава 5 — Биология растений.pdf · стр. 84–92", "Фото конспекта.jpg")
+  ("Лекция 3. Фотосинтез.mp4 · 24:15", "Глава 5 - Биология растений.pdf · стр. 84-92", "Фото конспекта.jpg")
 - Footer link in indigo: "Все источники (3)" with a chevron
 
 [NEGATIVE]
@@ -116,7 +116,7 @@ RIGHT ASSISTANT PANEL (320px, hairline left border):
 ```
 [STYLE CONTRACT]
 
-SCREEN: "Главная" — dashboard. Same left nav, active item "Главная".
+SCREEN: "Главная" - dashboard. Same left nav, active item "Главная".
 The right 320px column here is a compact activity rail, not the assistant.
 
 CENTER WORKSPACE:
@@ -126,14 +126,14 @@ CENTER WORKSPACE:
 - Card "Продолжить изучение": a wide horizontal card with subject label "Биология",
   title "Фотосинтез", a green progress bar at 68% with "68% изучено",
   and an outlined button "Продолжить"
-- Section "Недавние темы": 3 horizontal rows, not identical square tiles —
+- Section "Недавние темы": 3 horizontal rows, not identical square tiles -
   each row has a subject chip, a topic title ("Фотосинтез", "Клеточное дыхание", "Митоз и мейоз"),
   meta "3 источника · обновлено вчера", a thin progress bar and a chevron
 - Section "Последние конспекты": 2 compact rows with a document icon, title and timestamp
 
 RIGHT RAIL (320px):
 - Header "Очередь обработки"
-- Job card: file name "Лекция 4 — Дыхание.mp4", amber status chip "Транскрибируется",
+- Job card: file name "Лекция 4 - Дыхание.mp4", amber status chip "Транскрибируется",
   and a 4-step vertical stepper with completed steps as green checks and the current step highlighted:
   "В очереди", "Извлекается текст", "Транскрибируется", "Создаётся конспект"
 - Second job row: "Глава 6.pdf" with a green chip "Готово"
@@ -150,7 +150,7 @@ RIGHT RAIL (320px):
 ```
 [STYLE CONTRACT]
 
-SCREEN: "Библиотека". Left nav active item "Библиотека". No right assistant panel —
+SCREEN: "Библиотека". Left nav active item "Библиотека". No right assistant panel -
 the workspace spans the full width up to a 24px right padding.
 
 - H1 "Библиотека" plus muted count "24 материала"
@@ -161,11 +161,11 @@ the workspace spans the full width up to a 24px right padding.
 - TABLE view, hairline row separators, no zebra striping:
   columns "Название", "Тип", "Тема", "Размер", "Статус", "Добавлен", plus an overflow column.
   Rows with type icons and real values:
-  "Лекция 3 — Фотосинтез.mp4 | Видео | Фотосинтез | 24:15 | Готово (green chip) | 12 мая"
-  "Глава 5 — Биология растений.pdf | PDF | Фотосинтез | 8.4 МБ | Готово | 12 мая"
+  "Лекция 3. Фотосинтез.mp4 | Видео | Фотосинтез | 24:15 | Готово (green chip) | 12 мая"
+  "Глава 5 - Биология растений.pdf | PDF | Фотосинтез | 8.4 МБ | Готово | 12 мая"
   "Фото конспекта.jpg | Изображение | Фотосинтез | 1.2 МБ | Готово | 12 мая"
-  "Лекция 4 — Дыхание.mp4 | Видео | Клеточное дыхание | 31:08 | Транскрибируется (amber chip with a thin progress bar) | сегодня"
-  "Семинар.m4a | Аудио | — | 47:02 | В очереди (gray chip) | сегодня"
+  "Лекция 4 - Дыхание.mp4 | Видео | Клеточное дыхание | 31:08 | Транскрибируется (amber chip with a thin progress bar) | сегодня"
+  "Семинар.m4a | Аудио | - | 47:02 | В очереди (gray chip) | сегодня"
   "Конспект.docx | Документ | Митоз | 240 КБ | Требуется внимание (red chip) | вчера"
 - The first two rows have checked checkboxes, which reveals a floating selection bar at the bottom:
   "Выбрано: 2" with buttons "Объединить в тему", "Переместить", "Удалить"
@@ -175,7 +175,7 @@ the workspace spans the full width up to a 24px right padding.
 
 ---
 
-## 6. Добавление источника — поддержка любых форматов
+## 6. Добавление источника - поддержка любых форматов
 
 ```
 [STYLE CONTRACT]
@@ -195,8 +195,8 @@ MODAL CONTENT:
   "JPG", "PNG", "HEIC", "Скан", "YouTube", "Ссылка"
   and a muted caption "До 2 ГБ на файл"
 - Two queued file rows with a type icon, name, size, a thin indigo progress bar and an X:
-  "Лекция 3 — Фотосинтез.mp4 · 480 МБ · 62%",
-  "Глава 5 — Биология растений.pdf · 8.4 МБ · загружено (green check)"
+  "Лекция 3. Фотосинтез.mp4 · 480 МБ · 62%",
+  "Глава 5 - Биология растений.pdf · 8.4 МБ · загружено (green check)"
 - A compact two-column form: select "Предмет: Биология", select "Тема: Фотосинтез",
   select "Язык: Русский", input "Описание (необязательно)"
 - A checked checkbox row: "Начать обработку сразу после загрузки"
@@ -219,10 +219,10 @@ CENTER:
 - Breadcrumb "Биология / Клеточное дыхание", H1 "Клеточное дыхание"
 - An amber status chip next to the title: "Обрабатывается"
 - A wide processing card, white, hairline border:
-  a file row "Лекция 4 — Дыхание.mp4 · 31:08"
+  a file row "Лекция 4 - Дыхание.mp4 · 31:08"
   and a VERTICAL STEPPER, each state a row with an icon, a label and right-side meta:
   "В очереди" green check, "Извлекается текст" green check,
-  "Транскрибируется" — active, indigo spinner icon, thin indigo progress bar at 74%, meta "≈ 2 мин",
+  "Транскрибируется" - active, indigo spinner icon, thin indigo progress bar at 74%, meta "≈ 2 мин",
   then upcoming muted rows "Определяются темы", "Создаётся конспект", "Создаётся тест", "Готово"
 - A second collapsed card: "Скан лекции.jpg" with a red chip "Ошибка",
   error text "Не удалось распознать текст" and an outlined button "Повторить шаг"
@@ -247,7 +247,7 @@ Header identical to the canonical screen: breadcrumb "Биология / Фот�
 "68% изучено", buttons "Создать тест" and "+ Добавить источник".
 
 CENTER:
-- Toolbar row: a source selector chip "Лекция 3 — Фотосинтез.mp4",
+- Toolbar row: a source selector chip "Лекция 3. Фотосинтез.mp4",
   a search field "Поиск по транскрипции", a toggle "Только неуверенные фрагменты",
   and an outlined button "Экспорт" shown DISABLED with a small muted caption
 - A slim audio scrubber line with current position 12:42 and duration 24:15
@@ -266,7 +266,7 @@ a header, one previous question and answer pair, and the input "Спросить
 
 ---
 
-## 9. Создать тест — настройки
+## 9. Создать тест - настройки
 
 ```
 [STYLE CONTRACT]
@@ -275,14 +275,14 @@ SCREEN: topic workspace dimmed behind a centered MODAL, 640px wide, white, radiu
 
 MODAL "Настройки теста":
 - Title "Создать тест" plus a muted subline "Тема: Фотосинтез"
-- Block "Подтемы": four checkbox rows, three checked —
+- Block "Подтемы": four checkbox rows, three checked -
   "Световая фаза", "Темновая фаза", "Ключевые термины", "Хлоропласт и пигменты"
 - Block "Количество вопросов": a segmented control 10 | 15 | 20 with 15 selected in indigo
 - Block "Сложность": a segmented control "Базовая" | "Средняя" | "Высокая", "Средняя" selected
 - Block "Типы заданий": checkbox rows "Один вариант", "Несколько вариантов",
   "Соответствие", "Короткий ответ"
 - Block "Лимит времени": select "20 минут"
-- Block "Дополнительно": toggle rows with right-aligned switches —
+- Block "Дополнительно": toggle rows with right-aligned switches -
   "Подсказки" off, "Показывать ответ сразу" off,
   "Перемешивать вопросы" on in indigo, "Перемешивать варианты" on in indigo,
   "Создавать новый вариант при каждом запуске" on in indigo
@@ -308,7 +308,7 @@ CENTER (max reading width about 640px, centered inside the workspace column):
   question text at 20px "На каких структурах хлоропласта протекает световая фаза фотосинтеза?"
   and four answer rows, full width, radius 10px, hairline border, a radio circle on the left:
   "Строма", "Мембраны тилакоидов", "Наружная мембрана", "Матрикс"
-  — one row is HOVERED with a soft #EEF0FF fill, one row is SELECTED with a 1.5px indigo border
+  - one row is HOVERED with a soft #EEF0FF fill, one row is SELECTED with a 1.5px indigo border
 - Footer row: ghost button "Пропустить" on the left,
   primary indigo button "Ответить" on the right
 - A small indigo text link under the card: "Показать фрагмент конспекта"
@@ -339,14 +339,14 @@ CENTER:
   "80% правильных", "Время 14:22", "Сложность: Средняя"
 - Action row: primary indigo "Пройти ещё раз", outlined "Создать новый вариант",
   ghost "Вернуться к конспекту"
-- Section "Разбор ошибок": three expandable blocks, the first one expanded —
+- Section "Разбор ошибок": three expandable blocks, the first one expanded -
   question text, the wrong answer marked with a red X chip "Ваш ответ",
   the correct answer marked with a green check chip "Правильно",
   a short explanation paragraph in Russian,
   and citation chips "Глава 5 · стр. 88", "Лекция 3 · 18:47".
   The other two blocks are collapsed rows with question text and a red or amber marker.
-- Section "Рекомендации": two rows with thin icons —
-  "Повторить раздел «Темновая фаза»" and "Пересмотреть Лекцию 3 · 18:47–21:10", each with a chevron
+- Section "Рекомендации": two rows with thin icons -
+  "Повторить раздел «Темновая фаза»" and "Пересмотреть Лекцию 3 · 18:47-21:10", each with a chevron
 
 RIGHT PANEL: "Помощник по теме" with a suggested question chip
 "Объясни цикл Кальвина проще" and the input "Спросить по материалам…".
@@ -366,14 +366,14 @@ SCREEN: "Избранное". Left nav active "Избранное". Full-width w
 - H1 "Избранное" plus muted "9 сохранённых"
 - A filter chip row: "Всё" active on soft indigo, then "Конспекты", "Разделы", "Вопросы", "Источники"
 - A vertical list of VARIED rows, not a uniform card grid:
-  * Note row: document icon, title "Фотосинтез — конспект", subject chip "Биология",
+  * Note row: document icon, title "Фотосинтез - конспект", subject chip "Биология",
     two lines of preview text, meta "обновлён вчера", a filled indigo star on the right
   * Section row, slightly indented: "Раздел: Темновая фаза" with one preview line
     and a citation chip "Глава 5 · стр. 89"
   * Question row: "Какова роль фермента рубиско в темновой фазе?"
     with a small red badge "Ошибались 2 раза"
-  * Source row: video icon "Лекция 3 — Фотосинтез.mp4 · 24:15"
-  * Note row: "Клеточное дыхание — конспект" with a progress bar at 34%
+  * Source row: video icon "Лекция 3. Фотосинтез.mp4 · 24:15"
+  * Note row: "Клеточное дыхание - конспект" with a progress bar at 34%
 - At the bottom of the list an inline muted hint:
   "Добавляйте в избранное разделы конспекта и вопросы, чтобы вернуться к ним перед тестом"
 
@@ -415,10 +415,10 @@ CONTENT COLUMN (max 640px):
 
 ---
 
-## 14. Опционально — подписки на темы
+## 14. Опционально - подписки на темы
 
 > ⚠️ В `zachetka_ai_claude_master_prompt.md`, §4, биллинг и подписки явно исключены из текущего
-> scope. Этот экран — про **подписку на тему** (регулярная выдача индивидуальных конспектов),
+> scope. Этот экран - про **подписку на тему** (регулярная выдача индивидуальных конспектов),
 > а не про оплату. Генерируй только как сознательное расширение scope и не смешивай с тарифами.
 
 ```
@@ -440,7 +440,7 @@ RIGHT PANEL (320px), header "Подписки на темы", muted caption
   "Темновая фаза · 2 раза в неделю" on in indigo,
   "Ключевые термины · раз в месяц" off
 - A full-width outlined button "+ Добавить тему"
-- Divider, then a small preview card "Следующий конспект — в понедельник"
+- Divider, then a small preview card "Следующий конспект - в понедельник"
   with two preview text lines and an indigo link "Посмотреть пример"
 
 [NEGATIVE]
@@ -450,12 +450,12 @@ RIGHT PANEL (320px), header "Подписки на темы", muted caption
 
 ## 15. Responsive-варианты (тот же сайт, узкие ширины)
 
-MD требует проверки на 1280 / 1024 / 768 / 390. Мокапы — **без корпуса телефона**.
+MD требует проверки на 1280 / 1024 / 768 / 390. Мокапы - **без корпуса телефона**.
 
-### 15.1 — 1024px, помощник как drawer
+### 15.1 - 1024px, помощник как drawer
 
 ```
-[STYLE CONTRACT — override viewport to 1024x900]
+[STYLE CONTRACT - override viewport to 1024x900]
 
 SCREEN: the same "Конспект" screen at a 1024px-wide browser viewport.
 - The left nav collapses to a 64px icon rail: the logo glyph on top, six icons in a column,
@@ -470,12 +470,12 @@ SCREEN: the same "Конспект" screen at a 1024px-wide browser viewport.
 [NEGATIVE]
 ```
 
-### 15.2 — 390px, мобильный веб в браузере
+### 15.2 - 390px, мобильный веб в браузере
 
 ```
-[STYLE CONTRACT — override viewport to 390x844]
+[STYLE CONTRACT - override viewport to 390x844]
 
-SCREEN: the same website rendered in a MOBILE BROWSER VIEWPORT — show only the page canvas
+SCREEN: the same website rendered in a MOBILE BROWSER VIEWPORT - show only the page canvas
 at 390px wide, WITHOUT any phone body, bezel, notch, hand or device mockup.
 
 - Top bar: a hamburger icon, the wordmark "Зачётка AI", a search icon
@@ -520,10 +520,10 @@ at 390px wide, WITHOUT any phone body, bezel, notch, hand or device mockup.
 
 Отбраковывай генерацию, если нарушено хотя бы одно:
 
-- [ ] Ширины колонок читаются как 220 / flex / 320 px, разделители — волосяные линии, а не карточки с тенями.
+- [ ] Ширины колонок читаются как 220 / flex / 320 px, разделители - волосяные линии, а не карточки с тенями.
 - [ ] Фон страницы тёплый светло-серый `#F8F8F6`, поверхности белые, тёмной темы нет.
 - [ ] Индиго `#4F46E5` используется только для primary CTA, активного пункта, активной вкладки, ссылок-цитат и фокуса.
-- [ ] Активная вкладка подчёркнута, активный пункт навигации — на подложке `#EEF0FF`.
+- [ ] Активная вкладка подчёркнута, активный пункт навигации - на подложке `#EEF0FF`.
 - [ ] Цитаты выглядят как отдельные интерактивные чипы, а не как часть абзаца.
 - [ ] Нет ни одного emoji, самодельного значка или разностильной иконки.
 - [ ] Текст осмысленный и по теме, без Lorem Ipsum и «псевдобукв».

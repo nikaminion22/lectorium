@@ -257,7 +257,7 @@ function TranscriptEditor({ topicId }: { topicId: string }) {
   const [editingId, setEditingId] = useState<string | null>(null);
   const [segments, setSegments] = useState<TranscriptSegment[]>(demoSegments);
   const [draft, setDraft] = useState("");
-  /** Имя файла, распознанного локально. null — показана демо-расшифровка. */
+  /** Имя файла, распознанного локально. null - показана демо-расшифровка. */
   const [recognizedFile, setRecognizedFile] = useState<string | null>(null);
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error" | "conflict">("idle");
   const [saveMessage, setSaveMessage] = useState("");
@@ -272,7 +272,7 @@ function TranscriptEditor({ topicId }: { topicId: string }) {
   const [transcriberKey, setTranscriberKey] = useState(0);
   const [conflictingRecognition, setConflictingRecognition] = useState<string | null>(null);
 
-  // Расшифровка лежит файлом в папке проекта — переживает перезагрузку страницы.
+  // Расшифровка лежит файлом в папке проекта - переживает перезагрузку страницы.
   useEffect(() => {
     let cancelled = false;
     readTranscript(topicId)
@@ -399,7 +399,7 @@ function TranscriptEditor({ topicId }: { topicId: string }) {
       <div className="flex flex-wrap items-center gap-3">
         <div className="min-w-0 max-w-full overflow-hidden text-ellipsis">
           <Chip tone="primary">
-            {recognizedFile ?? (demoSegments.length ? "Лекция 3 — Фотосинтез.mp4" : "Расшифровка темы")}
+            {recognizedFile ?? (demoSegments.length ? "Лекция 3. Фотосинтез.mp4" : "Расшифровка темы")}
           </Chip>
         </div>
         {recognizedFile ? (
@@ -503,7 +503,7 @@ function TranscriptEditor({ topicId }: { topicId: string }) {
                           const next = segments.map((item) =>
                             item.id === segment.id ? { ...item, text: draft.trim() } : item,
                           );
-                          return persist(next, recognizedFile ?? "Лекция 3 — Фотосинтез.mp4");
+                          return persist(next, recognizedFile ?? "Лекция 3. Фотосинтез.mp4");
                         }}
                       >
                         {saveState === "saving" ? "Сохраняем…" : saveState === "error" ? "Повторить сохранение" : "Сохранить"}

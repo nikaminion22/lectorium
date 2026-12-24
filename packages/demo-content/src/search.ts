@@ -62,7 +62,7 @@ function commonPrefix(a: string, b: string): number {
 
 /**
  * Сравнение с поправкой на русские окончания: «фазе» и «фаза», «темновой» и
- * «темновая» считаются одним словом. Это не стемминг и не ИИ — ровно столько,
+ * «темновая» считаются одним словом. Это не стемминг и не ИИ - ровно столько,
  * чтобы поиск был полезным и оставался детерминированным.
  */
 function matches(a: string, b: string): boolean {
@@ -111,7 +111,7 @@ export function searchMaterials(question: string, limit = 3): MaterialHit[] {
   for (const section of PHOTOSYNTHESIS_NOTE.sections) {
     const body = [
       ...(section.paragraphs ?? []),
-      ...(section.terms ?? []).map((term) => `${term.term} — ${term.definition}`),
+      ...(section.terms ?? []).map((term) => `${term.term} - ${term.definition}`),
       ...(section.questions ?? []),
     ].join(" ");
     const headingScore = scoreText(queryTokens, section.heading);
@@ -133,7 +133,7 @@ export function searchMaterials(question: string, limit = 3): MaterialHit[] {
     const score = scoreText(queryTokens, segment.text);
     if (score > 0) {
       hits.push({
-        title: "Лекция 3 — Фотосинтез.mp4",
+        title: "Лекция 3. Фотосинтез.mp4",
         locator: formatTimecode(segment.startMs),
         href: `/topics/${PHOTOSYNTHESIS_NOTE.topicId}?tab=transcript`,
         snippet: trim(segment.text),
@@ -169,7 +169,7 @@ export function searchMaterials(question: string, limit = 3): MaterialHit[] {
     }
   }
 
-  // Совпадение по одному слову из трёх — это шум, а не ответ.
+  // Совпадение по одному слову из трёх - это шум, а не ответ.
   return hits
     .filter((hit) => hit.score >= MIN_RELEVANCE)
     .sort((a, b) => b.score - a.score)
@@ -233,7 +233,7 @@ const NAVIGATION_RULES: NavigationRule[] = [
     link: {
       label: "Библиотека",
       href: "/library",
-      hint: "Вкладка «Общая библиотека» — лекции всех пользователей по предметам. Там же создаются свои папки, в том числе скрытые.",
+      hint: "Вкладка «Общая библиотека» - лекции всех пользователей по предметам. Там же создаются свои папки, в том числе скрытые.",
     },
   },
   {

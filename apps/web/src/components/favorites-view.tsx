@@ -38,7 +38,7 @@ async function readFavorites() {
 export function FavoritesView() {
   const [tab, setTab] = useState<Tab>("active");
   const [filter, setFilter] = useState<FavoriteEntry["kind"] | "all">("all");
-  /** Снятые отметки. Записи не пропадают — переезжают во вкладку «Ранее отмеченные». */
+  /** Снятые отметки. Записи не пропадают - переезжают во вкладку «Ранее отмеченные». */
   const [archived, setArchived] = useState<string[]>([]);
   const [loadState, setLoadState] = useState<"loading" | "ready" | "error">("loading");
   const [loadAttempt, setLoadAttempt] = useState(0);
@@ -188,7 +188,7 @@ export function FavoritesView() {
             }
             description={
               tab === "active"
-                ? "Отмечайте звёздочкой разделы конспекта, вопросы и источники — они соберутся здесь."
+                ? "Отмечайте звёздочкой разделы конспекта, вопросы и источники - они соберутся здесь."
                 : "Когда снимете звёздочку, запись переедет сюда. Отсюда её можно вернуть в избранное."
             }
           />

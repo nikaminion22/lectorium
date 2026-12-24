@@ -151,7 +151,7 @@ const STATUS_TONE: Record<ProcessingStatus, ChipTone> = {
   failed: "danger",
 };
 
-/** Статус дублируется текстом, а не только цветом — требование §12. */
+/** Статус дублируется текстом, а не только цветом - требование §12. */
 export function StatusChip({ status }: { status: ProcessingStatus }) {
   return <Chip tone={STATUS_TONE[status]}>{PROCESSING_STATUS_LABEL[status]}</Chip>;
 }

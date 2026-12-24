@@ -31,7 +31,7 @@ export default function NotesPage() {
                 <FileText size={18} strokeWidth={1.75} className="shrink-0 text-ink-tertiary" />
                 <span className="min-w-0 flex-1">
                   <span className="block text-[15px] font-medium text-ink">
-                    {topic.title} — конспект
+                    {topic.title} - конспект
                   </span>
                   <span className="block text-[12.5px] text-ink-secondary">
                     {ready

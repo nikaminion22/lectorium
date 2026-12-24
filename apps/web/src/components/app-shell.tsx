@@ -34,7 +34,7 @@ const NAV_ITEMS = [
 
 function isActive(pathname: string, href: string): boolean {
   if (href === "/") return pathname === "/";
-  // Рабочее пространство темы открывается из «Конспектов» — по референсу активен именно он.
+  // Рабочее пространство темы открывается из «Конспектов» - по референсу активен именно он.
   if (href === "/notes") return pathname.startsWith("/notes") || pathname.startsWith("/topics/");
   if (href === "/topics") return pathname === "/topics";
   return pathname.startsWith(href);
@@ -131,7 +131,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="flex min-h-screen">
-      {/* >=1280: полная навигация 220px. 768–1279: icon rail 64px. */}
+      {/* >=1280: полная навигация 220px. 768-1279: icon rail 64px. */}
       <aside className="hidden shrink-0 border-r border-line md:block md:w-16 xl:w-[220px]">
         <div className="sticky top-0 h-screen">
           <div className="hidden h-full xl:block">

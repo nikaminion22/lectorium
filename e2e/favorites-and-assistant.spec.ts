@@ -18,36 +18,36 @@ test.describe("Избранное", () => {
   test("снятая отметка уходит в «Ранее отмеченные» и переживает перезагрузку", async ({ page }) => {
     await page.goto("/favorites");
 
-    const target = page.getByText("Фотосинтез — конспект");
+    const target = page.getByText("Фотосинтез - конспект");
     await expect(target).toBeVisible();
 
-    await page.getByRole("button", { name: /Убрать «Фотосинтез — конспект»/ }).click();
+    await page.getByRole("button", { name: /Убрать «Фотосинтез - конспект»/ }).click();
     await expect(target).toHaveCount(0);
 
     await page.getByRole("tab", { name: /Ранее отмеченные/ }).click();
-    await expect(page.getByText("Фотосинтез — конспект")).toBeVisible();
+    await expect(page.getByText("Фотосинтез - конспект")).toBeVisible();
 
     await page.reload();
 
-    await expect(page.getByText("Фотосинтез — конспект")).toHaveCount(0);
+    await expect(page.getByText("Фотосинтез - конспект")).toHaveCount(0);
     await page.getByRole("tab", { name: /Ранее отмеченные/ }).click();
-    await expect(page.getByText("Фотосинтез — конспект")).toBeVisible();
+    await expect(page.getByText("Фотосинтез - конспект")).toBeVisible();
   });
 
   test("запись возвращается из «Ранее отмеченные» обратно в избранное", async ({ page }) => {
     await page.goto("/favorites");
 
-    await page.getByRole("button", { name: /Убрать «Лекция 3 — Фотосинтез.mp4»/ }).click();
+    await page.getByRole("button", { name: /Убрать «Лекция 3. Фотосинтез.mp4»/ }).click();
     await page.getByRole("tab", { name: /Ранее отмеченные/ }).click();
 
-    await page.getByRole("button", { name: /Вернуть «Лекция 3 — Фотосинтез.mp4»/ }).click();
-    await expect(page.getByText("Лекция 3 — Фотосинтез.mp4")).toHaveCount(0);
+    await page.getByRole("button", { name: /Вернуть «Лекция 3. Фотосинтез.mp4»/ }).click();
+    await expect(page.getByText("Лекция 3. Фотосинтез.mp4")).toHaveCount(0);
 
     await page.getByRole("tab", { name: /^Избранное/ }).click();
-    await expect(page.getByText("Лекция 3 — Фотосинтез.mp4")).toBeVisible();
+    await expect(page.getByText("Лекция 3. Фотосинтез.mp4")).toBeVisible();
 
     await page.reload();
-    await expect(page.getByText("Лекция 3 — Фотосинтез.mp4")).toBeVisible();
+    await expect(page.getByText("Лекция 3. Фотосинтез.mp4")).toBeVisible();
   });
 
   test("фильтр по категории сужает список", async ({ page }) => {
@@ -56,7 +56,7 @@ test.describe("Избранное", () => {
     await page.getByRole("button", { name: "Вопросы" }).click();
 
     await expect(page.getByText(/Какова роль фермента рубиско/)).toBeVisible();
-    await expect(page.getByText("Лекция 3 — Фотосинтез.mp4")).toHaveCount(0);
+    await expect(page.getByText("Лекция 3. Фотосинтез.mp4")).toHaveCount(0);
   });
 
   test("отложенная загрузка сохраняет все прежние снятые отметки", async ({ page, request }) => {
@@ -78,15 +78,15 @@ test.describe("Избранное", () => {
     } finally {
       releaseLoad();
     }
-    await page.getByRole("button", { name: /Убрать «Фотосинтез — конспект»/ }).click();
+    await page.getByRole("button", { name: /Убрать «Фотосинтез - конспект»/ }).click();
     await expect(page.getByText("Отметка сохранена.")).toBeVisible();
     expect((await (await request.get(favoritesApi)).json()).removedIds).toEqual([...previous, "fav-1"]);
     await page.reload();
     await expect(page.getByText("Загружаем избранное…")).toHaveCount(0);
     await page.getByRole("tab", { name: /Ранее отмеченные/ }).click();
     await expect(page.getByText("Раздел: Темновая фаза", { exact: true })).toBeVisible();
-    await expect(page.getByText("Клеточное дыхание — конспект", { exact: true })).toBeVisible();
-    await expect(page.getByText("Фотосинтез — конспект", { exact: true })).toBeVisible();
+    await expect(page.getByText("Клеточное дыхание - конспект", { exact: true })).toBeVisible();
+    await expect(page.getByText("Фотосинтез - конспект", { exact: true })).toBeVisible();
   });
 
   test("ошибка записи сохраняет отметки и повторяет то же изменение", async ({ page, request }) => {
@@ -100,9 +100,9 @@ test.describe("Избранное", () => {
       await route.continue();
     });
     await page.goto("/favorites");
-    await page.getByRole("button", { name: /Убрать «Фотосинтез — конспект»/ }).click();
+    await page.getByRole("button", { name: /Убрать «Фотосинтез - конспект»/ }).click();
     await expect(page.getByRole("main").getByRole("alert")).toContainText("Не удалось сохранить отметку");
-    await expect(page.getByText("Фотосинтез — конспект", { exact: true })).toBeVisible();
+    await expect(page.getByText("Фотосинтез - конспект", { exact: true })).toBeVisible();
     await expect(page.getByRole("button", { name: /Убрать «Лекция 3/ })).toBeDisabled();
     expect((await (await request.get(favoritesApi)).json()).removedIds).toEqual(["fav-2"]);
     await page.getByRole("button", { name: "Повторить сохранение" }).click();
@@ -120,10 +120,10 @@ test.describe("Избранное", () => {
       await route.continue();
     });
     await page.goto("/favorites");
-    await page.getByRole("button", { name: /Убрать «Фотосинтез — конспект»/ }).click();
+    await page.getByRole("button", { name: /Убрать «Фотосинтез - конспект»/ }).click();
     try {
       await expect(page.getByText("Сохраняем отметку…")).toBeVisible();
-      await expect(page.getByText("Фотосинтез — конспект", { exact: true })).toBeVisible();
+      await expect(page.getByText("Фотосинтез - конспект", { exact: true })).toBeVisible();
       await expect(page.getByRole("button", { name: /Убрать «Лекция 3/ })).toBeDisabled();
       expect((await (await request.get(favoritesApi)).json()).removedIds).toEqual([]);
       await expect.poll(() => writes).toBe(1);
@@ -148,7 +148,7 @@ test.describe("Избранное", () => {
     await expect(page.getByRole("button", { name: /Убрать «/ })).toHaveCount(0);
     failRead = false;
     await page.getByRole("button", { name: "Повторить загрузку" }).click();
-    await expect(page.getByRole("button", { name: /Убрать «Фотосинтез — конспект»/ })).toBeEnabled();
+    await expect(page.getByRole("button", { name: /Убрать «Фотосинтез - конспект»/ })).toBeEnabled();
   });
 });
 
@@ -296,7 +296,7 @@ test.describe("Транскрипция", () => {
     await page.goto("/topics/topic-respiration?tab=transcript");
     await expect(page.getByText(/Расшифровки пока нет/)).toBeVisible();
     await expect(page.getByRole("button", { name: /Начнём с пигментов/ })).toHaveCount(0);
-    await expect(page.getByText("Лекция 3 — Фотосинтез.mp4", { exact: true })).toHaveCount(0);
+    await expect(page.getByText("Лекция 3. Фотосинтез.mp4", { exact: true })).toHaveCount(0);
     await expect(page.getByRole("button", { name: "Вернуть демо-запись" })).toHaveCount(0);
   });
 

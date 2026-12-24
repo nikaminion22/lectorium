@@ -17,7 +17,7 @@
 | Текущий этап | Проверенный локальный web-релиз-кандидат; GO только локальному демо, NO-GO публичному запуску; PostgreSQL и отдельный backend отложены |
 | Владелец продуктовых решений | Заказчик; имя, ответственный за релиз и дата публичного запуска не зафиксированы |
 | Визуальный эталон | [`docs/reference/topic-note-1440.jpg`](reference/topic-note-1440.jpg), контрольный размер 1440 × 1024 |
-| Основные источники требований | [`CLAUDE.md`](../CLAUDE.md), [`README.md`](../README.md), [`docs/action-map.md`](action-map.md), [мастер-промт](../../zachetka_ai_claude_master_prompt.md) |
+| Основные источники требований | [`CLAUDE.md`](../CLAUDE.md), [`README.md`](../README.md), [`docs/action-map.md`](action-map.md), [исходные требования](site-reference-pack/source/site-product-and-design-requirements.md) |
 
 ### Пользовательские сценарии
 

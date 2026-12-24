@@ -348,7 +348,7 @@ function SharedLibrary({
         if (subjectFilter !== "all" && subjectFilter !== "programme" && subject.id !== subjectFilter) {
           return false;
         }
-        // Свой только что созданный предмет показываем даже пустым — иначе кажется,
+        // Свой только что созданный предмет показываем даже пустым - иначе кажется,
         // что кнопка ничего не сделала.
         return bySubject.has(subject.id) || (!query.trim() && (
           customSubjectIds.has(subject.id) ||
@@ -686,7 +686,7 @@ function MyMaterials() {
                       {KIND_LABEL[source.kind]}
                     </td>
                     <td className="px-2 py-3 text-[13px] text-ink-secondary">
-                      {topic?.title ?? "—"}
+                      {topic?.title ?? "-"}
                     </td>
                     <td className="px-2 py-3 text-[13px] text-ink-secondary">
                       {source.meta || source.sizeLabel}

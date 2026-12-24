@@ -18,7 +18,7 @@ export function createRng(seed: string): () => number {
   };
 }
 
-/** Перемешивание Фишера — Йетса с внешним источником случайности. */
+/** Перемешивание Фишера - Йетса с внешним источником случайности. */
 export function shuffle<T>(items: readonly T[], rng: () => number): T[] {
   const result = [...items];
   for (let i = result.length - 1; i > 0; i -= 1) {

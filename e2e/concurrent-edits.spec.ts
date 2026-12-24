@@ -70,14 +70,14 @@ test("две вкладки конспекта: конфликт сохраня�
 test("две вкладки избранного не возвращают чужую снятую отметку", async ({ page, context, request }) => {
   const other = await context.newPage();
   await Promise.all([page.goto("/favorites"), other.goto("/favorites")]);
-  const secondAction = other.getByRole("button", { name: /Убрать «Лекция 3 — Фотосинтез.mp4»/ });
+  const secondAction = other.getByRole("button", { name: /Убрать «Лекция 3. Фотосинтез.mp4»/ });
   await expect(secondAction).toBeEnabled();
-  await page.getByRole("button", { name: /Убрать «Фотосинтез — конспект»/ }).click();
+  await page.getByRole("button", { name: /Убрать «Фотосинтез - конспект»/ }).click();
   await expect(page.getByText("Отметка сохранена.")).toBeVisible();
   const winner = await (await request.get(favoritesApi)).json();
   await secondAction.click();
   await expect(other.getByRole("main").getByRole("alert")).toContainText("Избранное изменено в другой вкладке");
-  await expect(other.getByText("Не сохранено: убрать «Лекция 3 — Фотосинтез.mp4».")).toBeVisible();
+  await expect(other.getByText("Не сохранено: убрать «Лекция 3. Фотосинтез.mp4».")).toBeVisible();
   await expect(secondAction).toBeDisabled();
   expect(await (await request.get(favoritesApi)).json()).toEqual(winner);
   await other.getByRole("button", { name: "Загрузить сохранённую версию" }).click();
@@ -87,14 +87,14 @@ test("две вкладки избранного не возвращают чу�
   await other.getByRole("button", { name: "Загрузить сохранённую версию" }).click();
   await dialog.getByRole("button", { name: "Отменить изменение и загрузить" }).click();
   await expect(dialog).toHaveCount(0);
-  await expect(other.getByRole("button", { name: /Убрать «Фотосинтез — конспект»/ })).toHaveCount(0);
+  await expect(other.getByRole("button", { name: /Убрать «Фотосинтез - конспект»/ })).toHaveCount(0);
   await secondAction.click();
   await expect(other.getByText("Отметка сохранена.")).toBeVisible();
   expect((await (await request.get(favoritesApi)).json()).removedIds).toEqual(["fav-1", "fav-4"]);
   await other.reload();
   await other.getByRole("tab", { name: /Ранее отмеченные/ }).click();
-  await expect(other.getByRole("button", { name: /Вернуть «Фотосинтез — конспект»/ })).toBeVisible();
-  await expect(other.getByRole("button", { name: /Вернуть «Лекция 3 — Фотосинтез.mp4»/ })).toBeVisible();
+  await expect(other.getByRole("button", { name: /Вернуть «Фотосинтез - конспект»/ })).toBeVisible();
+  await expect(other.getByRole("button", { name: /Вернуть «Лекция 3. Фотосинтез.mp4»/ })).toBeVisible();
 });
 
 test("две вкладки расшифровки сохраняют черновик при конфликте и остальные поля при восстановлении", async ({ page, context, request }) => {
@@ -179,7 +179,7 @@ const lostAcknowledgmentCases = [
   },
   {
     name: "избранное", api: favoritesApi, url: "/favorites", success: /Отметка сохранена\./,
-    change: async (page: Page) => { await page.getByRole("button", { name: /Убрать «Фотосинтез — конспект»/ }).click(); },
+    change: async (page: Page) => { await page.getByRole("button", { name: /Убрать «Фотосинтез - конспект»/ }).click(); },
   },
   {
     name: "расшифровка", api: transcriptApi, url: transcriptUrl, success: /Расшифровка сохранена в папке проекта/,

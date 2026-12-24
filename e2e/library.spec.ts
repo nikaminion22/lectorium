@@ -49,7 +49,7 @@ test.describe("Библиотека", () => {
 
     await expect(page.getByRole("columnheader", { name: "Статус" })).toBeVisible();
     await expect(
-      page.getByRole("cell", { name: "Лекция 4 — Дыхание.mp4", exact: true }),
+      page.getByRole("cell", { name: "Лекция 4 - Дыхание.mp4", exact: true }),
     ).toBeVisible();
   });
 

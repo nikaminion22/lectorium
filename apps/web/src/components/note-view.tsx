@@ -52,7 +52,7 @@ function SectionBody({
             <span className="mt-2 size-1 shrink-0 rounded-full bg-ink" />
             <span>
               <strong className="font-semibold">{term.term}</strong>
-              <span className="text-ink-secondary"> — {term.definition}</span>
+              <span className="text-ink-secondary"> - {term.definition}</span>
               {term.citationId ? (
                 <span className="ml-2 align-middle">
                   <CitationChip citationId={term.citationId} />
